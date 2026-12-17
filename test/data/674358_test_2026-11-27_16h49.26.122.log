@@ -1,0 +1,408 @@
+5.1422 	WARNING 	Trailing spaces were removed from the data file path 'C:\test\data/674358_test_2026-11-27_16h49.26.122', it will be saved as 'C:\test\data\674358_test_2026-11-27_16h49.26.122'.
+5.1447 	INFO 	Loaded monitor calibration from ['2026_11_24 16:35']
+5.1522 	WARNING 	User requested fullscreen with size [1024  768], but screen is actually [2880, 1800]. Using actual size
+6.7845 	INFO 	Using renderer 'Intel(R) Arc(TM) 140V GPU (16GB)' for graphics
+6.7845 	INFO 	OpenGL version supported by driver is 4..
+6.8079 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000022A6C813A30>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000022A6C8139D0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000022A6B1F9C00>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([2880, 1800]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+6.8080 	EXP 	window1: backgroundImage = ''
+6.8080 	EXP 	window1: backgroundFit = 'none'
+7.0543 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+7.0544 	EXP 	window1: recordFrameIntervals = False
+7.1909 	EXP 	window1: recordFrameIntervals = True
+8.8572 	EXP 	window1: recordFrameIntervals = False
+8.8572 	EXP 	Screen (0) actual frame rate measured at 59.89Hz
+12.0801 	ERROR 	The Gazepoint eyetracker requires package 'psychopy-eyetracker-gazepoint' to be installed. Please install this package and restart the session to enable support.
+12.0814 	ERROR 	The Gazepoint eyetracker requires package 'psychopy-eyetracker-gazepoint' to be installed. Please install this package and restart the session to enable support.
+12.2209 	INFO 	keyboard.Keyboard is using ptb backend.
+12.2209 	EXP 	test: status = STARTED
+12.2320 	EXP 	Created introduction = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='introduction', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+12.2438 	EXP 	Created stimuli = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='stimuli', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1.6, 0.9]), texRes=128.0, units='height', win=Window(...))
+12.2673 	EXP 	Created fixation = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='src/fixation_cross.png', interpolate=True, mask=None, maskParams=None, name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1.6, 0.9]), texRes=128.0, units='height', win=Window(...))
+12.2702 	EXP 	Created txt = ROI(__class__=<class 'psychopy.visual.roi.ROI'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([ 0.89803922, -0.34117647, -0.28627451]), lineColorSpace='rgb', lineRGB=array([ 0.89803922, -0.34117647, -0.28627451]), lineWidth=2, name='txt', opacity=0.5, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+12.2709 	EXP 	Created per = ROI(__class__=<class 'psychopy.visual.roi.ROI'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([ 0.89803922, -0.34117647, -0.28627451]), lineColorSpace='rgb', lineRGB=array([ 0.89803922, -0.34117647, -0.28627451]), lineWidth=2, name='per', opacity=0.5, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+12.2717 	EXP 	Created obj = ROI(__class__=<class 'psychopy.visual.roi.ROI'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([ 0.89803922, -0.34117647, -0.28627451]), lineColorSpace='rgb', lineRGB=array([ 0.89803922, -0.34117647, -0.28627451]), lineWidth=2, name='obj', opacity=0.5, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+12.2722 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+0.0052 	EXP 	txt: depth = -3
+0.0052 	EXP 	per: depth = -4
+0.0052 	EXP 	obj: depth = -5
+0.0088 	EXP 	Imported src/intro.xlsx as conditions, 7 conditions, 1 params
+0.0090 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'intro_txt': '\n\n\n\nIntroducion\n\n\n페이지를 넘기려면 스페이스바를 눌러주세요\n', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+0.0567 	INFO 	Keyboard events cleared
+0.0566 	EXP 	introduction: height = np.float64(0.05)
+0.0566 	EXP 	introduction: height = np.float64(0.05)
+0.0566 	EXP 	introduction: height = np.float64(0.05)
+0.0566 	EXP 	introduction: text = '\n\n\n\nIntroducion\n\n\n페이지를 넘기려면 스페이스바를 눌러주세요\n'
+0.0566 	EXP 	introduction: autoDraw = True
+1.2222 	EXP 	Device response: <KeyPress from None: t=1.2069110000156797, value=space, duration=None>
+1.2223 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'intro_txt': '\n안녕하세요.\n\n실험에 참여해주셔서 감사합니다.\n', 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+1.2344 	INFO 	Keyboard events cleared
+1.2344 	EXP 	introduction: autoDraw = False
+1.2344 	EXP 	introduction: height = np.float64(0.05)
+1.2344 	EXP 	introduction: height = np.float64(0.05)
+1.2344 	EXP 	introduction: height = np.float64(0.05)
+1.2344 	EXP 	introduction: text = '\n안녕하세요.\n\n실험에 참여해주셔서 감사합니다.\n'
+1.2344 	EXP 	introduction: autoDraw = True
+1.2357 	DATA 	Keypress: space
+1.3349 	EXP 	Device response: <KeyPress from None: t=1.2069110000156797, value=space, duration=0.12635360000422224>
+1.5520 	EXP 	Device response: <KeyPress from None: t=1.5382289999979548, value=space, duration=None>
+1.5521 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'intro_txt': '\n이번 실험에서는 AI로 생성된 유튜브 썸네일 총 15개가 제시되며, \n\n썸네일은 5가지 카테고리로 구성되어 있습니다.\n\n각 썸네일은 5초 동안 화면에 나타납니다.\n', 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+1.5741 	INFO 	Keyboard events cleared
+1.5740 	EXP 	introduction: autoDraw = False
+1.5740 	EXP 	introduction: height = np.float64(0.05)
+1.5740 	EXP 	introduction: height = np.float64(0.05)
+1.5740 	EXP 	introduction: height = np.float64(0.05)
+1.5740 	EXP 	introduction: text = '\n이번 실험에서는 AI로 생성된 유튜브 썸네일 총 15개가 제시되며, \n\n썸네일은 5가지 카테고리로 구성되어 있습니다.\n\n각 썸네일은 5초 동안 화면에 나타납니다.\n'
+1.5740 	EXP 	introduction: autoDraw = True
+1.5748 	DATA 	Keypress: space
+1.6850 	EXP 	Device response: <KeyPress from None: t=1.5382289999979548, value=space, duration=0.13981830002740026>
+1.8186 	EXP 	Device response: <KeyPress from None: t=1.8182910000323318, value=space, duration=None>
+1.8187 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'intro_txt': '\n실험 중에는 평소 유튜브에서 영상을 탐색하듯이 자연스럽게 화면을 봐주시면 됩니다.\n\n썸네일을 보다가 해당 영상을 보고 싶다는 생각이 들면 스페이스바를 눌러주세요.\n\n보고 싶지 않다면 아무것도 누르지 않으셔도 됩니다.\n', 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+1.8396 	INFO 	Keyboard events cleared
+1.8396 	EXP 	introduction: autoDraw = False
+1.8396 	EXP 	introduction: height = np.float64(0.05)
+1.8396 	EXP 	introduction: height = np.float64(0.05)
+1.8396 	EXP 	introduction: height = np.float64(0.05)
+1.8396 	EXP 	introduction: text = '\n실험 중에는 평소 유튜브에서 영상을 탐색하듯이 자연스럽게 화면을 봐주시면 됩니다.\n\n썸네일을 보다가 해당 영상을 보고 싶다는 생각이 들면 스페이스바를 눌러주세요.\n\n보고 싶지 않다면 아무것도 누르지 않으셔도 됩니다.\n'
+1.8396 	EXP 	introduction: autoDraw = True
+1.8403 	DATA 	Keypress: space
+1.9684 	EXP 	Device response: <KeyPress from None: t=1.8182910000323318, value=space, duration=0.14284300000872463>
+2.1177 	EXP 	Device response: <KeyPress from None: t=2.112847000011243, value=space, duration=None>
+2.1178 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'intro_txt': '\n또한 각 썸네일이 나타나기 전, 화면 중앙에 십자가(+) 표시가 제시됩니다.\n\n이때는 십자가를 응시해주시고, 썸네일이 나타나면 자유롭게 시선을 이동하며 봐주시면 됩니다.\n', 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+2.1339 	INFO 	Keyboard events cleared
+2.1339 	EXP 	introduction: autoDraw = False
+2.1339 	EXP 	introduction: height = np.float64(0.05)
+2.1339 	EXP 	introduction: height = np.float64(0.05)
+2.1339 	EXP 	introduction: height = np.float64(0.05)
+2.1339 	EXP 	introduction: text = '\n또한 각 썸네일이 나타나기 전, 화면 중앙에 십자가(+) 표시가 제시됩니다.\n\n이때는 십자가를 응시해주시고, 썸네일이 나타나면 자유롭게 시선을 이동하며 봐주시면 됩니다.\n'
+2.1339 	EXP 	introduction: autoDraw = True
+2.1347 	DATA 	Keypress: space
+2.2689 	EXP 	Device response: <KeyPress from None: t=2.112847000011243, value=space, duration=0.13908140000421554>
+2.4851 	EXP 	Device response: <KeyPress from None: t=2.4733553000260144, value=space, duration=None>
+2.4854 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'intro_txt': '정답이나 오답은 없으니, 평소 유튜브를 이용하는 것처럼 자연스럽게 참여해 주시면 됩니다.', 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+2.5003 	INFO 	Keyboard events cleared
+2.5003 	EXP 	introduction: autoDraw = False
+2.5003 	EXP 	introduction: height = np.float64(0.05)
+2.5003 	EXP 	introduction: height = np.float64(0.05)
+2.5003 	EXP 	introduction: height = np.float64(0.05)
+2.5003 	EXP 	introduction: text = '정답이나 오답은 없으니, 평소 유튜브를 이용하는 것처럼 자연스럽게 참여해 주시면 됩니다.'
+2.5003 	EXP 	introduction: autoDraw = True
+2.5017 	DATA 	Keypress: space
+2.6349 	EXP 	Device response: <KeyPress from None: t=2.4733553000260144, value=space, duration=0.1492121000192128>
+2.8522 	EXP 	Device response: <KeyPress from None: t=2.83688760001678, value=space, duration=None>
+2.8524 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'intro_txt': '\n준비되셨으면 시작하겠습니다.\n\n스페이스바를 누르면 실험이 바로 시작됩니다.\n', 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+2.8600 	DATA 	Keypress: space
+2.8672 	INFO 	Keyboard events cleared
+2.8671 	EXP 	introduction: autoDraw = False
+2.8671 	EXP 	introduction: height = np.float64(0.05)
+2.8671 	EXP 	introduction: height = np.float64(0.05)
+2.8671 	EXP 	introduction: height = np.float64(0.05)
+2.8671 	EXP 	introduction: text = '\n준비되셨으면 시작하겠습니다.\n\n스페이스바를 누르면 실험이 바로 시작됩니다.\n'
+2.8671 	EXP 	introduction: autoDraw = True
+3.0186 	EXP 	Device response: <KeyPress from None: t=2.83688760001678, value=space, duration=0.18039400002453476>
+3.2687 	EXP 	Device response: <KeyPress from None: t=3.2550729000358842, value=space, duration=None>
+3.3249 	EXP 	Imported src/img.xlsx as conditions, 15 conditions, 70 params
+3.3253 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'set_1': 'C:\\test\\src\\5-2-A', 'txt_position_1': (0.04, -0.24), 'txt_size_1': (1.36, 0.29), 'per_position_1': (-0.45, 0.19), 'per_size_1': (0.69, 0.53), 'obj_position_1': (0.37, 0.17), 'obj_size_1': (0.82, 0.49), 'set_2': 'C:\\test\\src\\5-2-A', 'txt_position_2': (0.04, -0.24), 'txt_size_2': (1.36, 0.29), 'per_position_2': (-0.45, 0.19), 'per_size_2': (0.69, 0.53), 'obj_position_2': (0.37, 0.17), 'obj_size_2': (0.82, 0.49), 'set_3': 'C:\\test\\src\\5-2-C', 'txt_position_3': (0.25, -0.25), 'txt_size_3': (1.05, 0.28), 'per_position_3': (0.51, 0.18), 'per_size_3': (0.57, 0.54), 'obj_position_3': (-0.55, -0.08), 'obj_size_3': (0.49, 0.66), 'set_4': 'C:\\test\\src\\5-2-B', 'txt_position_4': (-0.28, 0.17), 'txt_size_4': (0.95, 0.36), 'per_position_4': (0.51, 0.0), 'per_size_4': (0.57, 0.9), 'obj_position_4': (-0.29, -0.23), 'obj_size_4': (0.91, 0.39), 'set_5': 'C:\\test\\src\\5-2-C', 'txt_position_5': (0.25, -0.25), 'txt_size_5': (1.05, 0.28), 'per_position_5': (0.51, 0.18), 'per_size_5': (0.57, 0.54), 'obj_position_5': (-0.55, -0.08), 'obj_size_5': (0.49, 0.66), 'set_6': 'C:\\test\\src\\5-2-B', 'txt_position_6': (-0.28, 0.17), 'txt_size_6': (0.95, 0.36), 'per_position_6': (0.51, 0.0), 'per_size_6': (0.57, 0.9), 'obj_position_6': (-0.29, -0.23), 'obj_size_6': (0.91, 0.39), 'set_7': 'C:\\test\\src\\5-2-A', 'txt_position_7': (0.04, -0.24), 'txt_size_7': (1.36, 0.29), 'per_position_7': (-0.45, 0.19), 'per_size_7': (0.69, 0.53), 'obj_position_7': (0.37, 0.17), 'obj_size_7': (0.82, 0.49), 'set_8': 'C:\\test\\src\\5-2-C', 'txt_position_8': (0.25, -0.25), 'txt_size_8': (1.05, 0.28), 'per_position_8': (0.51, 0.18), 'per_size_8': (0.57, 0.54), 'obj_position_8': (-0.55, -0.08), 'obj_size_8': (0.49, 0.66), 'set_9': 'C:\\test\\src\\5-2-C', 'txt_position_9': (0.25, -0.25), 'txt_size_9': (1.05, 0.28), 'per_position_9': (0.51, 0.18), 'per_size_9': (0.57, 0.54), 'obj_position_9': (-0.55, -0.08), 'obj_size_9': (0.49, 0.66), 'set_10': 'C:\\test\\src\\5-2-B', 'txt_position_10': (-0.28, 0.17), 'txt_size_10': (0.95, 0.36), 'per_position_10': (0.51, 0.0), 'per_size_10': (0.57, 0.9), 'obj_position_10': (-0.29, -0.23), 'obj_size_10': (0.91, 0.39), 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+3.3257 	WARNING 	Requested image 'C:\\test\\src\\5-2-A' not found but similar filename 'C:\\test\\src\\5-2-A.png' exists. This will be used instead but changing the filename is advised.
+3.3380 	EXP 	introduction: autoDraw = False
+3.3380 	EXP 	stimuli: image = 'C:\\test\\src\\5-2-A'
+3.3380 	EXP 	fixation: autoDraw = True
+3.3384 	DATA 	Keypress: space
+3.4018 	EXP 	Device response: <KeyPress from None: t=3.2550729000358842, value=space, duration=0.13190430001122877>
+5.2862 	INFO 	Keyboard events cleared
+5.2861 	EXP 	stimuli: autoDraw = True
+5.2861 	EXP 	txt: autoDraw = True
+5.2861 	EXP 	per: autoDraw = True
+5.2861 	EXP 	obj: autoDraw = True
+5.3529 	EXP 	fixation: autoDraw = False
+6.9863 	EXP 	Device response: <KeyPress from None: t=6.970130300032906, value=space, duration=None>
+6.9867 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'set_1': 'C:\\test\\src\\2-3-C', 'txt_position_1': (0.27, -0.24), 'txt_size_1': (1.06, 0.37), 'per_position_1': (0.48, 0.2), 'per_size_1': (0.64, 0.5), 'obj_position_1': (-0.53, 0.0), 'obj_size_1': (0.53, 0.9), 'set_2': 'C:\\test\\src\\2-3-A', 'txt_position_2': (0.0, -0.31), 'txt_size_2': (1.54, 0.23), 'per_position_2': (-0.44, 0.13), 'per_size_2': (0.72, 0.64), 'obj_position_2': (0.39, 0.13), 'obj_size_2': (0.82, 0.64), 'set_3': 'C:\\test\\src\\2-3-B', 'txt_position_3': (-0.29, 0.23), 'txt_size_3': (0.94, 0.4), 'per_position_3': (0.5, 0.0), 'per_size_3': (0.61, 0.9), 'obj_position_3': (-0.29, -0.21), 'obj_size_3': (0.94, 0.47), 'set_4': 'C:\\test\\src\\2-3-B', 'txt_position_4': (-0.29, 0.23), 'txt_size_4': (0.94, 0.4), 'per_position_4': (0.5, 0.0), 'per_size_4': (0.61, 0.9), 'obj_position_4': (-0.29, -0.21), 'obj_size_4': (0.94, 0.47), 'set_5': 'C:\\test\\src\\2-3-C', 'txt_position_5': (0.27, -0.24), 'txt_size_5': (1.06, 0.37), 'per_position_5': (0.48, 0.2), 'per_size_5': (0.64, 0.5), 'obj_position_5': (-0.53, 0.0), 'obj_size_5': (0.53, 0.9), 'set_6': 'C:\\test\\src\\2-3-A', 'txt_position_6': (0.0, -0.31), 'txt_size_6': (1.54, 0.23), 'per_position_6': (-0.44, 0.13), 'per_size_6': (0.72, 0.64), 'obj_position_6': (0.39, 0.13), 'obj_size_6': (0.82, 0.64), 'set_7': 'C:\\test\\src\\2-3-B', 'txt_position_7': (-0.29, 0.23), 'txt_size_7': (0.94, 0.4), 'per_position_7': (0.5, 0.0), 'per_size_7': (0.61, 0.9), 'obj_position_7': (-0.29, -0.21), 'obj_size_7': (0.94, 0.47), 'set_8': 'C:\\test\\src\\2-3-B', 'txt_position_8': (-0.29, 0.23), 'txt_size_8': (0.94, 0.4), 'per_position_8': (0.5, 0.0), 'per_size_8': (0.61, 0.9), 'obj_position_8': (-0.29, -0.21), 'obj_size_8': (0.94, 0.47), 'set_9': 'C:\\test\\src\\2-3-C', 'txt_position_9': (0.27, -0.24), 'txt_size_9': (1.06, 0.37), 'per_position_9': (0.48, 0.2), 'per_size_9': (0.64, 0.5), 'obj_position_9': (-0.53, 0.0), 'obj_size_9': (0.53, 0.9), 'set_10': 'C:\\test\\src\\2-3-A', 'txt_position_10': (0.0, -0.31), 'txt_size_10': (1.54, 0.23), 'per_position_10': (-0.44, 0.13), 'per_size_10': (0.72, 0.64), 'obj_position_10': (0.39, 0.13), 'obj_size_10': (0.82, 0.64), 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+6.9872 	WARNING 	Requested image 'C:\\test\\src\\2-3-C' not found but similar filename 'C:\\test\\src\\2-3-C.png' exists. This will be used instead but changing the filename is advised.
+7.0273 	DATA 	Keypress: space
+7.0328 	EXP 	stimuli: autoDraw = False
+7.0328 	EXP 	fixation: autoDraw = False
+7.0328 	EXP 	txt: autoDraw = False
+7.0328 	EXP 	per: autoDraw = False
+7.0328 	EXP 	obj: autoDraw = False
+7.0328 	EXP 	stimuli: image = 'C:\\test\\src\\2-3-C'
+7.0328 	EXP 	fixation: autoDraw = True
+7.1166 	EXP 	Device response: <KeyPress from None: t=6.970130300032906, value=space, duration=0.1365832999581471>
+9.0021 	INFO 	Keyboard events cleared
+9.0020 	EXP 	stimuli: autoDraw = True
+9.0020 	EXP 	txt: autoDraw = True
+9.0020 	EXP 	per: autoDraw = True
+9.0020 	EXP 	obj: autoDraw = True
+9.0354 	EXP 	fixation: autoDraw = False
+9.6676 	EXP 	Device response: <KeyPress from None: t=9.664779300044756, value=space, duration=None>
+9.6678 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'set_1': 'C:\\test\\src\\2-2-A', 'txt_position_1': (0.11, -0.28), 'txt_size_1': (1.29, 0.33), 'per_position_1': (-0.4, 0.18), 'per_size_1': (0.8, 0.55), 'obj_position_1': (0.41, 0.18), 'obj_size_1': (0.77, 0.55), 'set_2': 'C:\\test\\src\\2-2-B', 'txt_position_2': (-0.39, 0.16), 'txt_size_2': (0.73, 0.48), 'per_position_2': (0.4, 0.0), 'per_size_2': (0.81, 0.9), 'obj_position_2': (-0.41, -0.28), 'obj_size_2': (0.77, 0.35), 'set_3': 'C:\\test\\src\\2-2-C', 'txt_position_3': (0.28, -0.29), 'txt_size_3': (1.03, 0.28), 'per_position_3': (0.37, 0.15), 'per_size_3': (0.85, 0.6), 'obj_position_3': (-0.45, 0.15), 'obj_size_3': (0.71, 0.6), 'set_4': 'C:\\test\\src\\2-2-A', 'txt_position_4': (0.11, -0.28), 'txt_size_4': (1.29, 0.33), 'per_position_4': (-0.4, 0.18), 'per_size_4': (0.8, 0.55), 'obj_position_4': (0.41, 0.18), 'obj_size_4': (0.77, 0.55), 'set_5': 'C:\\test\\src\\2-2-B', 'txt_position_5': (-0.39, 0.16), 'txt_size_5': (0.73, 0.48), 'per_position_5': (0.4, 0.0), 'per_size_5': (0.81, 0.9), 'obj_position_5': (-0.41, -0.28), 'obj_size_5': (0.77, 0.35), 'set_6': 'C:\\test\\src\\2-2-C', 'txt_position_6': (0.28, -0.29), 'txt_size_6': (1.03, 0.28), 'per_position_6': (0.37, 0.15), 'per_size_6': (0.85, 0.6), 'obj_position_6': (-0.45, 0.15), 'obj_size_6': (0.71, 0.6), 'set_7': 'C:\\test\\src\\2-2-C', 'txt_position_7': (0.28, -0.29), 'txt_size_7': (1.03, 0.28), 'per_position_7': (0.37, 0.15), 'per_size_7': (0.85, 0.6), 'obj_position_7': (-0.45, 0.15), 'obj_size_7': (0.71, 0.6), 'set_8': 'C:\\test\\src\\2-2-A', 'txt_position_8': (0.11, -0.28), 'txt_size_8': (1.29, 0.33), 'per_position_8': (-0.4, 0.18), 'per_size_8': (0.8, 0.55), 'obj_position_8': (0.41, 0.18), 'obj_size_8': (0.77, 0.55), 'set_9': 'C:\\test\\src\\2-2-B', 'txt_position_9': (-0.39, 0.16), 'txt_size_9': (0.73, 0.48), 'per_position_9': (0.4, 0.0), 'per_size_9': (0.81, 0.9), 'obj_position_9': (-0.41, -0.28), 'obj_size_9': (0.77, 0.35), 'set_10': 'C:\\test\\src\\2-2-C', 'txt_position_10': (0.28, -0.29), 'txt_size_10': (1.03, 0.28), 'per_position_10': (0.37, 0.15), 'per_size_10': (0.85, 0.6), 'obj_position_10': (-0.45, 0.15), 'obj_size_10': (0.71, 0.6), 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+9.6682 	WARNING 	Requested image 'C:\\test\\src\\2-2-A' not found but similar filename 'C:\\test\\src\\2-2-A.png' exists. This will be used instead but changing the filename is advised.
+9.6840 	EXP 	stimuli: autoDraw = False
+9.6840 	EXP 	fixation: autoDraw = False
+9.6840 	EXP 	txt: autoDraw = False
+9.6840 	EXP 	per: autoDraw = False
+9.6840 	EXP 	obj: autoDraw = False
+9.6840 	EXP 	stimuli: image = 'C:\\test\\src\\2-2-A'
+9.6840 	EXP 	fixation: autoDraw = True
+9.6844 	DATA 	Keypress: space
+9.8006 	EXP 	Device response: <KeyPress from None: t=9.664779300044756, value=space, duration=0.12684059998719022>
+11.6698 	INFO 	Keyboard events cleared
+11.6697 	EXP 	stimuli: autoDraw = True
+11.6697 	EXP 	txt: autoDraw = True
+11.6697 	EXP 	per: autoDraw = True
+11.6697 	EXP 	obj: autoDraw = True
+11.6856 	EXP 	fixation: autoDraw = False
+12.1845 	EXP 	Device response: <KeyPress from None: t=12.17110150004737, value=space, duration=None>
+12.1848 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'set_1': 'C:\\test\\src\\1-3-C', 'txt_position_1': (0.4, -0.21), 'txt_size_1': (0.79, 0.42), 'per_position_1': (0.42, 0.23), 'per_size_1': (0.76, 0.44), 'obj_position_1': (-0.4, 0.0), 'obj_size_1': (0.79, 0.9), 'set_2': 'C:\\test\\src\\1-3-A', 'txt_position_2': (0.01, -0.3), 'txt_size_2': (1.53, 0.25), 'per_position_2': (-0.36, 0.14), 'per_size_2': (0.89, 0.62), 'obj_position_2': (0.45, 0.14), 'obj_size_2': (0.69, 0.62), 'set_3': 'C:\\test\\src\\1-3-B', 'txt_position_3': (-0.3, 0.23), 'txt_size_3': (0.94, 0.42), 'per_position_3': (0.49, 0.0), 'per_size_3': (0.61, 0.9), 'obj_position_3': (-0.36, -0.22), 'obj_size_3': (0.64, 0.45), 'set_4': 'C:\\test\\src\\1-3-B', 'txt_position_4': (-0.3, 0.23), 'txt_size_4': (0.94, 0.42), 'per_position_4': (0.49, 0.0), 'per_size_4': (0.61, 0.9), 'obj_position_4': (-0.36, -0.22), 'obj_size_4': (0.64, 0.45), 'set_5': 'C:\\test\\src\\1-3-A', 'txt_position_5': (0.01, -0.3), 'txt_size_5': (1.53, 0.25), 'per_position_5': (-0.36, 0.14), 'per_size_5': (0.89, 0.62), 'obj_position_5': (0.45, 0.14), 'obj_size_5': (0.69, 0.62), 'set_6': 'C:\\test\\src\\1-3-C', 'txt_position_6': (0.4, -0.21), 'txt_size_6': (0.79, 0.42), 'per_position_6': (0.42, 0.23), 'per_size_6': (0.76, 0.44), 'obj_position_6': (-0.4, 0.0), 'obj_size_6': (0.79, 0.9), 'set_7': 'C:\\test\\src\\1-3-B', 'txt_position_7': (-0.3, 0.23), 'txt_size_7': (0.94, 0.42), 'per_position_7': (0.49, 0.0), 'per_size_7': (0.61, 0.9), 'obj_position_7': (-0.36, -0.22), 'obj_size_7': (0.64, 0.45), 'set_8': 'C:\\test\\src\\1-3-C', 'txt_position_8': (0.4, -0.21), 'txt_size_8': (0.79, 0.42), 'per_position_8': (0.42, 0.23), 'per_size_8': (0.76, 0.44), 'obj_position_8': (-0.4, 0.0), 'obj_size_8': (0.79, 0.9), 'set_9': 'C:\\test\\src\\1-3-A', 'txt_position_9': (0.01, -0.3), 'txt_size_9': (1.53, 0.25), 'per_position_9': (-0.36, 0.14), 'per_size_9': (0.89, 0.62), 'obj_position_9': (0.45, 0.14), 'obj_size_9': (0.69, 0.62), 'set_10': 'C:\\test\\src\\1-3-B', 'txt_position_10': (-0.3, 0.23), 'txt_size_10': (0.94, 0.42), 'per_position_10': (0.49, 0.0), 'per_size_10': (0.61, 0.9), 'obj_position_10': (-0.36, -0.22), 'obj_size_10': (0.64, 0.45), 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+12.1852 	WARNING 	Requested image 'C:\\test\\src\\1-3-C' not found but similar filename 'C:\\test\\src\\1-3-C.png' exists. This will be used instead but changing the filename is advised.
+12.2267 	EXP 	stimuli: autoDraw = False
+12.2267 	EXP 	fixation: autoDraw = False
+12.2267 	EXP 	txt: autoDraw = False
+12.2267 	EXP 	per: autoDraw = False
+12.2267 	EXP 	obj: autoDraw = False
+12.2267 	EXP 	stimuli: image = 'C:\\test\\src\\1-3-C'
+12.2267 	EXP 	fixation: autoDraw = True
+12.2271 	DATA 	Keypress: space
+12.3004 	EXP 	Device response: <KeyPress from None: t=12.17110150004737, value=space, duration=0.11997049994533882>
+14.1867 	INFO 	Keyboard events cleared
+14.1866 	EXP 	stimuli: autoDraw = True
+14.1866 	EXP 	txt: autoDraw = True
+14.1866 	EXP 	per: autoDraw = True
+14.1866 	EXP 	obj: autoDraw = True
+14.2360 	EXP 	fixation: autoDraw = False
+14.7016 	EXP 	Device response: <KeyPress from None: t=14.685588299995288, value=space, duration=None>
+14.7021 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'set_1': 'C:\\test\\src\\4-1-A', 'txt_position_1': (0.03, -0.3), 'txt_size_1': (1.25, 0.25), 'per_position_1': (-0.47, 0.14), 'per_size_1': (0.65, 0.62), 'obj_position_1': (0.35, 0.12), 'obj_size_1': (0.9, 0.58), 'set_2': 'C:\\test\\src\\4-1-A', 'txt_position_2': (0.03, -0.3), 'txt_size_2': (1.25, 0.25), 'per_position_2': (-0.47, 0.14), 'per_size_2': (0.65, 0.62), 'obj_position_2': (0.35, 0.12), 'obj_size_2': (0.9, 0.58), 'set_3': 'C:\\test\\src\\4-1-B', 'txt_position_3': (-0.3, 0.3), 'txt_size_3': (0.94, 0.24), 'per_position_3': (0.49, 0.0), 'per_size_3': (0.61, 0.9), 'obj_position_3': (-0.39, -0.14), 'obj_size_3': (0.75, 0.59), 'set_4': 'C:\\test\\src\\4-1-C', 'txt_position_4': (0.4, -0.31), 'txt_size_4': (0.79, 0.23), 'per_position_4': (0.42, 0.13), 'per_size_4': (0.77, 0.64), 'obj_position_4': (-0.4, -0.07), 'obj_size_4': (0.79, 0.76), 'set_5': 'C:\\test\\src\\4-1-C', 'txt_position_5': (0.4, -0.31), 'txt_size_5': (0.79, 0.23), 'per_position_5': (0.42, 0.13), 'per_size_5': (0.77, 0.64), 'obj_position_5': (-0.4, -0.07), 'obj_size_5': (0.79, 0.76), 'set_6': 'C:\\test\\src\\4-1-B', 'txt_position_6': (-0.3, 0.3), 'txt_size_6': (0.94, 0.24), 'per_position_6': (0.49, 0.0), 'per_size_6': (0.61, 0.9), 'obj_position_6': (-0.39, -0.14), 'obj_size_6': (0.75, 0.59), 'set_7': 'C:\\test\\src\\4-1-B', 'txt_position_7': (-0.3, 0.3), 'txt_size_7': (0.94, 0.24), 'per_position_7': (0.49, 0.0), 'per_size_7': (0.61, 0.9), 'obj_position_7': (-0.39, -0.14), 'obj_size_7': (0.75, 0.59), 'set_8': 'C:\\test\\src\\4-1-C', 'txt_position_8': (0.4, -0.31), 'txt_size_8': (0.79, 0.23), 'per_position_8': (0.42, 0.13), 'per_size_8': (0.77, 0.64), 'obj_position_8': (-0.4, -0.07), 'obj_size_8': (0.79, 0.76), 'set_9': 'C:\\test\\src\\4-1-A', 'txt_position_9': (0.03, -0.3), 'txt_size_9': (1.25, 0.25), 'per_position_9': (-0.47, 0.14), 'per_size_9': (0.65, 0.62), 'obj_position_9': (0.35, 0.12), 'obj_size_9': (0.9, 0.58), 'set_10': 'C:\\test\\src\\4-1-A', 'txt_position_10': (0.03, -0.3), 'txt_size_10': (1.25, 0.25), 'per_position_10': (-0.47, 0.14), 'per_size_10': (0.65, 0.62), 'obj_position_10': (0.35, 0.12), 'obj_size_10': (0.9, 0.58), 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+14.7025 	WARNING 	Requested image 'C:\\test\\src\\4-1-A' not found but similar filename 'C:\\test\\src\\4-1-A.png' exists. This will be used instead but changing the filename is advised.
+14.7435 	DATA 	Keypress: space
+14.7479 	EXP 	stimuli: autoDraw = False
+14.7479 	EXP 	fixation: autoDraw = False
+14.7479 	EXP 	txt: autoDraw = False
+14.7479 	EXP 	per: autoDraw = False
+14.7479 	EXP 	obj: autoDraw = False
+14.7479 	EXP 	stimuli: image = 'C:\\test\\src\\4-1-A'
+14.7479 	EXP 	fixation: autoDraw = True
+14.8006 	EXP 	Device response: <KeyPress from None: t=14.685588299995288, value=space, duration=0.10571700002765283>
+16.7192 	INFO 	Keyboard events cleared
+16.7191 	EXP 	stimuli: autoDraw = True
+16.7191 	EXP 	txt: autoDraw = True
+16.7191 	EXP 	per: autoDraw = True
+16.7191 	EXP 	obj: autoDraw = True
+16.7518 	EXP 	fixation: autoDraw = False
+17.1514 	EXP 	Device response: <KeyPress from None: t=17.150863100017887, value=space, duration=None>
+17.1517 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'set_1': 'C:\\test\\src\\3-3-A', 'txt_position_1': (0.28, -0.33), 'txt_size_1': (1.01, 0.19), 'per_position_1': (-0.14, 0.12), 'per_size_1': (0.86, 0.67), 'obj_position_1': (0.54, 0.03), 'obj_size_1': (0.34, 0.49), 'set_2': 'C:\\test\\src\\3-3-B', 'txt_position_2': (-0.31, 0.31), 'txt_size_2': (0.87, 0.18), 'per_position_2': (0.47, 0.0), 'per_size_2': (0.66, 0.9), 'obj_position_2': (-0.43, -0.23), 'obj_size_2': (0.47, 0.42), 'set_3': 'C:\\test\\src\\3-3-C', 'txt_position_3': (0.33, -0.33), 'txt_size_3': (0.9, 0.19), 'per_position_3': (0.46, 0.11), 'per_size_3': (0.68, 0.67), 'obj_position_3': (-0.44, -0.12), 'obj_size_3': (0.61, 0.66), 'set_4': 'C:\\test\\src\\3-3-C', 'txt_position_4': (0.33, -0.33), 'txt_size_4': (0.9, 0.19), 'per_position_4': (0.46, 0.11), 'per_size_4': (0.68, 0.67), 'obj_position_4': (-0.44, -0.12), 'obj_size_4': (0.61, 0.66), 'set_5': 'C:\\test\\src\\3-3-A', 'txt_position_5': (0.28, -0.33), 'txt_size_5': (1.01, 0.19), 'per_position_5': (-0.14, 0.12), 'per_size_5': (0.86, 0.67), 'obj_position_5': (0.54, 0.03), 'obj_size_5': (0.34, 0.49), 'set_6': 'C:\\test\\src\\3-3-B', 'txt_position_6': (-0.31, 0.31), 'txt_size_6': (0.87, 0.18), 'per_position_6': (0.47, 0.0), 'per_size_6': (0.66, 0.9), 'obj_position_6': (-0.43, -0.23), 'obj_size_6': (0.47, 0.42), 'set_7': 'C:\\test\\src\\3-3-C', 'txt_position_7': (0.33, -0.33), 'txt_size_7': (0.9, 0.19), 'per_position_7': (0.46, 0.11), 'per_size_7': (0.68, 0.67), 'obj_position_7': (-0.44, -0.12), 'obj_size_7': (0.61, 0.66), 'set_8': 'C:\\test\\src\\3-3-A', 'txt_position_8': (0.28, -0.33), 'txt_size_8': (1.01, 0.19), 'per_position_8': (-0.14, 0.12), 'per_size_8': (0.86, 0.67), 'obj_position_8': (0.54, 0.03), 'obj_size_8': (0.34, 0.49), 'set_9': 'C:\\test\\src\\3-3-B', 'txt_position_9': (-0.31, 0.31), 'txt_size_9': (0.87, 0.18), 'per_position_9': (0.47, 0.0), 'per_size_9': (0.66, 0.9), 'obj_position_9': (-0.43, -0.23), 'obj_size_9': (0.47, 0.42), 'set_10': 'C:\\test\\src\\3-3-C', 'txt_position_10': (0.33, -0.33), 'txt_size_10': (0.9, 0.19), 'per_position_10': (0.46, 0.11), 'per_size_10': (0.68, 0.67), 'obj_position_10': (-0.44, -0.12), 'obj_size_10': (0.61, 0.66), 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+17.1520 	WARNING 	Requested image 'C:\\test\\src\\3-3-A' not found but similar filename 'C:\\test\\src\\3-3-A.png' exists. This will be used instead but changing the filename is advised.
+17.1671 	EXP 	stimuli: autoDraw = False
+17.1671 	EXP 	fixation: autoDraw = False
+17.1671 	EXP 	txt: autoDraw = False
+17.1671 	EXP 	per: autoDraw = False
+17.1671 	EXP 	obj: autoDraw = False
+17.1671 	EXP 	stimuli: image = 'C:\\test\\src\\3-3-A'
+17.1671 	EXP 	fixation: autoDraw = True
+17.1675 	DATA 	Keypress: space
+17.2508 	EXP 	Device response: <KeyPress from None: t=17.150863100017887, value=space, duration=0.09173360001295805>
+19.1686 	INFO 	Keyboard events cleared
+19.1685 	EXP 	stimuli: autoDraw = True
+19.1685 	EXP 	fixation: autoDraw = False
+19.1685 	EXP 	txt: autoDraw = True
+19.1685 	EXP 	per: autoDraw = True
+19.1685 	EXP 	obj: autoDraw = True
+19.6025 	EXP 	Device response: <KeyPress from None: t=19.589892600022722, value=space, duration=None>
+19.6031 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'set_1': 'C:\\test\\src\\5-1-C', 'txt_position_1': (0.19, -0.25), 'txt_size_1': (1.16, 0.29), 'per_position_1': (0.52, 0.18), 'per_size_1': (0.56, 0.54), 'obj_position_1': (-0.26, 0.15), 'obj_size_1': (0.96, 0.48), 'set_2': 'C:\\test\\src\\5-1-B', 'txt_position_2': (-0.27, 0.18), 'txt_size_2': (0.98, 0.33), 'per_position_2': (0.52, 0.0), 'per_size_2': (0.56, 0.9), 'obj_position_2': (-0.31, -0.21), 'obj_size_2': (0.86, 0.44), 'set_3': 'C:\\test\\src\\5-1-B', 'txt_position_3': (-0.27, 0.18), 'txt_size_3': (0.98, 0.33), 'per_position_3': (0.52, 0.0), 'per_size_3': (0.56, 0.9), 'obj_position_3': (-0.31, -0.21), 'obj_size_3': (0.86, 0.44), 'set_4': 'C:\\test\\src\\5-1-A', 'txt_position_4': (0.02, -0.25), 'txt_size_4': (1.46, 0.3), 'per_position_4': (-0.41, 0.18), 'per_size_4': (0.63, 0.54), 'obj_position_4': (0.38, 0.18), 'obj_size_4': (0.83, 0.54), 'set_5': 'C:\\test\\src\\5-1-A', 'txt_position_5': (0.02, -0.25), 'txt_size_5': (1.46, 0.3), 'per_position_5': (-0.41, 0.18), 'per_size_5': (0.63, 0.54), 'obj_position_5': (0.38, 0.18), 'obj_size_5': (0.83, 0.54), 'set_6': 'C:\\test\\src\\5-1-C', 'txt_position_6': (0.19, -0.25), 'txt_size_6': (1.16, 0.29), 'per_position_6': (0.52, 0.18), 'per_size_6': (0.56, 0.54), 'obj_position_6': (-0.26, 0.15), 'obj_size_6': (0.96, 0.48), 'set_7': 'C:\\test\\src\\5-1-C', 'txt_position_7': (0.19, -0.25), 'txt_size_7': (1.16, 0.29), 'per_position_7': (0.52, 0.18), 'per_size_7': (0.56, 0.54), 'obj_position_7': (-0.26, 0.15), 'obj_size_7': (0.96, 0.48), 'set_8': 'C:\\test\\src\\5-1-A', 'txt_position_8': (0.02, -0.25), 'txt_size_8': (1.46, 0.3), 'per_position_8': (-0.41, 0.18), 'per_size_8': (0.63, 0.54), 'obj_position_8': (0.38, 0.18), 'obj_size_8': (0.83, 0.54), 'set_9': 'C:\\test\\src\\5-1-B', 'txt_position_9': (-0.27, 0.18), 'txt_size_9': (0.98, 0.33), 'per_position_9': (0.52, 0.0), 'per_size_9': (0.56, 0.9), 'obj_position_9': (-0.31, -0.21), 'obj_size_9': (0.86, 0.44), 'set_10': 'C:\\test\\src\\5-1-A', 'txt_position_10': (0.02, -0.25), 'txt_size_10': (1.46, 0.3), 'per_position_10': (-0.41, 0.18), 'per_size_10': (0.63, 0.54), 'obj_position_10': (0.38, 0.18), 'obj_size_10': (0.83, 0.54), 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+19.6035 	WARNING 	Requested image 'C:\\test\\src\\5-1-C' not found but similar filename 'C:\\test\\src\\5-1-C.png' exists. This will be used instead but changing the filename is advised.
+19.6166 	EXP 	stimuli: autoDraw = False
+19.6166 	EXP 	fixation: autoDraw = False
+19.6166 	EXP 	txt: autoDraw = False
+19.6166 	EXP 	per: autoDraw = False
+19.6166 	EXP 	obj: autoDraw = False
+19.6166 	EXP 	stimuli: image = 'C:\\test\\src\\5-1-C'
+19.6166 	EXP 	fixation: autoDraw = True
+19.6170 	DATA 	Keypress: space
+19.7009 	EXP 	Device response: <KeyPress from None: t=19.589892600022722, value=space, duration=0.10124320001341403>
+20.7839 	EXP 	Device response: <KeyPress from None: t=20.781174600007944, value=space, duration=None>
+20.8023 	DATA 	Keypress: space
+20.9339 	EXP 	Device response: <KeyPress from None: t=20.781174600007944, value=space, duration=0.1506163000012748>
+21.5510 	EXP 	Device response: <KeyPress from None: t=21.536452900036238, value=space, duration=None>
+21.5680 	DATA 	Keypress: space
+21.6187 	INFO 	Keyboard events cleared
+21.6187 	EXP 	stimuli: autoDraw = True
+21.6187 	EXP 	fixation: autoDraw = False
+21.6187 	EXP 	txt: autoDraw = True
+21.6187 	EXP 	per: autoDraw = True
+21.6187 	EXP 	obj: autoDraw = True
+21.6689 	EXP 	Device response: <KeyPress from None: t=21.536452900036238, value=space, duration=0.11768909997772425>
+22.2185 	EXP 	Device response: <KeyPress from None: t=22.212505500006955, value=space, duration=None>
+22.2189 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'set_1': 'C:\\test\\src\\1-2-B', 'txt_position_1': (-0.3, 0.23), 'txt_size_1': (0.96, 0.42), 'per_position_1': (0.5, 0.0), 'per_size_1': (0.6, 0.9), 'obj_position_1': (-0.25, -0.22), 'obj_size_1': (0.86, 0.46), 'set_2': 'C:\\test\\src\\1-2-C', 'txt_position_2': (0.45, -0.23), 'txt_size_2': (0.69, 0.41), 'per_position_2': (0.45, 0.22), 'per_size_2': (0.7, 0.46), 'obj_position_2': (-0.36, 0.0), 'obj_size_2': (0.88, 0.9), 'set_3': 'C:\\test\\src\\1-2-A', 'txt_position_3': (0.01, -0.3), 'txt_size_3': (1.53, 0.25), 'per_position_3': (-0.41, 0.14), 'per_size_3': (0.78, 0.62), 'obj_position_3': (0.4, 0.14), 'obj_size_3': (0.8, 0.62), 'set_4': 'C:\\test\\src\\1-2-C', 'txt_position_4': (0.45, -0.23), 'txt_size_4': (0.69, 0.41), 'per_position_4': (0.45, 0.22), 'per_size_4': (0.7, 0.46), 'obj_position_4': (-0.36, 0.0), 'obj_size_4': (0.88, 0.9), 'set_5': 'C:\\test\\src\\1-2-B', 'txt_position_5': (-0.3, 0.23), 'txt_size_5': (0.96, 0.42), 'per_position_5': (0.5, 0.0), 'per_size_5': (0.6, 0.9), 'obj_position_5': (-0.25, -0.22), 'obj_size_5': (0.86, 0.46), 'set_6': 'C:\\test\\src\\1-2-A', 'txt_position_6': (0.01, -0.3), 'txt_size_6': (1.53, 0.25), 'per_position_6': (-0.41, 0.14), 'per_size_6': (0.78, 0.62), 'obj_position_6': (0.4, 0.14), 'obj_size_6': (0.8, 0.62), 'set_7': 'C:\\test\\src\\1-2-A', 'txt_position_7': (0.01, -0.3), 'txt_size_7': (1.53, 0.25), 'per_position_7': (-0.41, 0.14), 'per_size_7': (0.78, 0.62), 'obj_position_7': (0.4, 0.14), 'obj_size_7': (0.8, 0.62), 'set_8': 'C:\\test\\src\\1-2-B', 'txt_position_8': (-0.3, 0.23), 'txt_size_8': (0.96, 0.42), 'per_position_8': (0.5, 0.0), 'per_size_8': (0.6, 0.9), 'obj_position_8': (-0.25, -0.22), 'obj_size_8': (0.86, 0.46), 'set_9': 'C:\\test\\src\\1-2-C', 'txt_position_9': (0.45, -0.23), 'txt_size_9': (0.69, 0.41), 'per_position_9': (0.45, 0.22), 'per_size_9': (0.7, 0.46), 'obj_position_9': (-0.36, 0.0), 'obj_size_9': (0.88, 0.9), 'set_10': 'C:\\test\\src\\1-2-C', 'txt_position_10': (0.45, -0.23), 'txt_size_10': (0.69, 0.41), 'per_position_10': (0.45, 0.22), 'per_size_10': (0.7, 0.46), 'obj_position_10': (-0.36, 0.0), 'obj_size_10': (0.88, 0.9), 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+22.2193 	WARNING 	Requested image 'C:\\test\\src\\1-2-B' not found but similar filename 'C:\\test\\src\\1-2-B.png' exists. This will be used instead but changing the filename is advised.
+22.2607 	EXP 	stimuli: autoDraw = False
+22.2607 	EXP 	fixation: autoDraw = False
+22.2607 	EXP 	txt: autoDraw = False
+22.2607 	EXP 	per: autoDraw = False
+22.2607 	EXP 	obj: autoDraw = False
+22.2607 	EXP 	stimuli: image = 'C:\\test\\src\\1-2-B'
+22.2607 	EXP 	fixation: autoDraw = True
+22.2610 	DATA 	Keypress: space
+22.3171 	EXP 	Device response: <KeyPress from None: t=22.212505500006955, value=space, duration=0.09697750001214445>
+24.2364 	INFO 	Keyboard events cleared
+24.2363 	EXP 	stimuli: autoDraw = True
+24.2363 	EXP 	txt: autoDraw = True
+24.2363 	EXP 	per: autoDraw = True
+24.2363 	EXP 	obj: autoDraw = True
+24.2688 	EXP 	fixation: autoDraw = False
+25.0189 	EXP 	Device response: <KeyPress from None: t=25.00249879999319, value=space, duration=None>
+25.0192 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'set_1': 'C:\\test\\src\\1-1-A', 'txt_position_1': (0.02, -0.31), 'txt_size_1': (1.51, 0.25), 'per_position_1': (-0.48, 0.14), 'per_size_1': (0.64, 0.62), 'obj_position_1': (0.4, 0.14), 'obj_size_1': (0.79, 0.62), 'set_2': 'C:\\test\\src\\1-1-B', 'txt_position_2': (-0.28, 0.23), 'txt_size_2': (0.92, 0.43), 'per_position_2': (0.49, 0.0), 'per_size_2': (0.61, 0.9), 'obj_position_2': (-0.33, -0.22), 'obj_size_2': (0.58, 0.44), 'set_3': 'C:\\test\\src\\1-1-C', 'txt_position_3': (0.31, -0.23), 'txt_size_3': (0.94, 0.42), 'per_position_3': (0.28, 0.19), 'per_size_3': (0.73, 0.52), 'obj_position_3': (-0.37, 0.0), 'obj_size_3': (0.47, 0.9), 'set_4': 'C:\\test\\src\\1-1-A', 'txt_position_4': (0.02, -0.31), 'txt_size_4': (1.51, 0.25), 'per_position_4': (-0.48, 0.14), 'per_size_4': (0.64, 0.62), 'obj_position_4': (0.4, 0.14), 'obj_size_4': (0.79, 0.62), 'set_5': 'C:\\test\\src\\1-1-C', 'txt_position_5': (0.31, -0.23), 'txt_size_5': (0.94, 0.42), 'per_position_5': (0.28, 0.19), 'per_size_5': (0.73, 0.52), 'obj_position_5': (-0.37, 0.0), 'obj_size_5': (0.47, 0.9), 'set_6': 'C:\\test\\src\\1-1-B', 'txt_position_6': (-0.28, 0.23), 'txt_size_6': (0.92, 0.43), 'per_position_6': (0.49, 0.0), 'per_size_6': (0.61, 0.9), 'obj_position_6': (-0.33, -0.22), 'obj_size_6': (0.58, 0.44), 'set_7': 'C:\\test\\src\\1-1-C', 'txt_position_7': (0.31, -0.23), 'txt_size_7': (0.94, 0.42), 'per_position_7': (0.28, 0.19), 'per_size_7': (0.73, 0.52), 'obj_position_7': (-0.37, 0.0), 'obj_size_7': (0.47, 0.9), 'set_8': 'C:\\test\\src\\1-1-A', 'txt_position_8': (0.02, -0.31), 'txt_size_8': (1.51, 0.25), 'per_position_8': (-0.48, 0.14), 'per_size_8': (0.64, 0.62), 'obj_position_8': (0.4, 0.14), 'obj_size_8': (0.79, 0.62), 'set_9': 'C:\\test\\src\\1-1-B', 'txt_position_9': (-0.28, 0.23), 'txt_size_9': (0.92, 0.43), 'per_position_9': (0.49, 0.0), 'per_size_9': (0.61, 0.9), 'obj_position_9': (-0.33, -0.22), 'obj_size_9': (0.58, 0.44), 'set_10': 'C:\\test\\src\\1-1-A', 'txt_position_10': (0.02, -0.31), 'txt_size_10': (1.51, 0.25), 'per_position_10': (-0.48, 0.14), 'per_size_10': (0.64, 0.62), 'obj_position_10': (0.4, 0.14), 'obj_size_10': (0.79, 0.62), 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+25.0196 	WARNING 	Requested image 'C:\\test\\src\\1-1-A' not found but similar filename 'C:\\test\\src\\1-1-A.png' exists. This will be used instead but changing the filename is advised.
+25.0597 	DATA 	Keypress: space
+25.0644 	EXP 	stimuli: autoDraw = False
+25.0644 	EXP 	fixation: autoDraw = False
+25.0644 	EXP 	txt: autoDraw = False
+25.0644 	EXP 	per: autoDraw = False
+25.0644 	EXP 	obj: autoDraw = False
+25.0644 	EXP 	stimuli: image = 'C:\\test\\src\\1-1-A'
+25.0644 	EXP 	fixation: autoDraw = True
+25.1343 	EXP 	Device response: <KeyPress from None: t=25.00249879999319, value=space, duration=0.11523670004680753>
+27.0213 	INFO 	Keyboard events cleared
+27.0212 	EXP 	stimuli: autoDraw = True
+27.0212 	EXP 	txt: autoDraw = True
+27.0212 	EXP 	per: autoDraw = True
+27.0212 	EXP 	obj: autoDraw = True
+27.0690 	EXP 	fixation: autoDraw = False
+27.2872 	EXP 	Device response: <KeyPress from None: t=27.279765899991617, value=space, duration=None>
+27.2876 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'set_1': 'C:\\test\\src\\4-3-B', 'txt_position_1': (-0.3, 0.3), 'txt_size_1': (0.93, 0.22), 'per_position_1': (0.49, 0.0), 'per_size_1': (0.61, 0.9), 'obj_position_1': (-0.36, -0.13), 'obj_size_1': (0.74, 0.6), 'set_2': 'C:\\test\\src\\4-3-C', 'txt_position_2': (0.4, -0.3), 'txt_size_2': (0.74, 0.16), 'per_position_2': (0.41, 0.12), 'per_size_2': (0.77, 0.66), 'obj_position_2': (-0.39, -0.07), 'obj_size_2': (0.81, 0.71), 'set_3': 'C:\\test\\src\\4-3-C', 'txt_position_3': (0.4, -0.3), 'txt_size_3': (0.74, 0.16), 'per_position_3': (0.41, 0.12), 'per_size_3': (0.77, 0.66), 'obj_position_3': (-0.39, -0.07), 'obj_size_3': (0.81, 0.71), 'set_4': 'C:\\test\\src\\4-3-A', 'txt_position_4': (-0.2, -0.33), 'txt_size_4': (1.04, 0.19), 'per_position_4': (-0.38, 0.11), 'per_size_4': (0.83, 0.68), 'obj_position_4': (0.43, 0.1), 'obj_size_4': (0.74, 0.66), 'set_5': 'C:\\test\\src\\4-3-B', 'txt_position_5': (-0.3, 0.3), 'txt_size_5': (0.93, 0.22), 'per_position_5': (0.49, 0.0), 'per_size_5': (0.61, 0.9), 'obj_position_5': (-0.36, -0.13), 'obj_size_5': (0.74, 0.6), 'set_6': 'C:\\test\\src\\4-3-A', 'txt_position_6': (-0.2, -0.33), 'txt_size_6': (1.04, 0.19), 'per_position_6': (-0.38, 0.11), 'per_size_6': (0.83, 0.68), 'obj_position_6': (0.43, 0.1), 'obj_size_6': (0.74, 0.66), 'set_7': 'C:\\test\\src\\4-3-A', 'txt_position_7': (-0.2, -0.33), 'txt_size_7': (1.04, 0.19), 'per_position_7': (-0.38, 0.11), 'per_size_7': (0.83, 0.68), 'obj_position_7': (0.43, 0.1), 'obj_size_7': (0.74, 0.66), 'set_8': 'C:\\test\\src\\4-3-B', 'txt_position_8': (-0.3, 0.3), 'txt_size_8': (0.93, 0.22), 'per_position_8': (0.49, 0.0), 'per_size_8': (0.61, 0.9), 'obj_position_8': (-0.36, -0.13), 'obj_size_8': (0.74, 0.6), 'set_9': 'C:\\test\\src\\4-3-C', 'txt_position_9': (0.4, -0.3), 'txt_size_9': (0.74, 0.16), 'per_position_9': (0.41, 0.12), 'per_size_9': (0.77, 0.66), 'obj_position_9': (-0.39, -0.07), 'obj_size_9': (0.81, 0.71), 'set_10': 'C:\\test\\src\\4-3-B', 'txt_position_10': (-0.3, 0.3), 'txt_size_10': (0.93, 0.22), 'per_position_10': (0.49, 0.0), 'per_size_10': (0.61, 0.9), 'obj_position_10': (-0.36, -0.13), 'obj_size_10': (0.74, 0.6), 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+27.2880 	WARNING 	Requested image 'C:\\test\\src\\4-3-B' not found but similar filename 'C:\\test\\src\\4-3-B.png' exists. This will be used instead but changing the filename is advised.
+27.3348 	EXP 	stimuli: autoDraw = False
+27.3348 	EXP 	fixation: autoDraw = False
+27.3348 	EXP 	txt: autoDraw = False
+27.3348 	EXP 	per: autoDraw = False
+27.3348 	EXP 	obj: autoDraw = False
+27.3348 	EXP 	stimuli: image = 'C:\\test\\src\\4-3-B'
+27.3348 	EXP 	fixation: autoDraw = True
+27.3352 	DATA 	Keypress: space
+27.3835 	EXP 	Device response: <KeyPress from None: t=27.279765899991617, value=space, duration=0.10331130004487932>
+29.3016 	INFO 	Keyboard events cleared
+29.3015 	EXP 	stimuli: autoDraw = True
+29.3015 	EXP 	txt: autoDraw = True
+29.3015 	EXP 	per: autoDraw = True
+29.3015 	EXP 	obj: autoDraw = True
+29.3347 	EXP 	fixation: autoDraw = False
+29.5018 	EXP 	Device response: <KeyPress from None: t=29.495177700009663, value=space, duration=None>
+29.5022 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'set_1': 'C:\\test\\src\\3-1-C', 'txt_position_1': (0.34, -0.35), 'txt_size_1': (0.89, 0.16), 'per_position_1': (0.46, 0.1), 'per_size_1': (0.68, 0.7), 'obj_position_1': (-0.43, -0.11), 'obj_size_1': (0.62, 0.39), 'set_2': 'C:\\test\\src\\3-1-C', 'txt_position_2': (0.34, -0.35), 'txt_size_2': (0.89, 0.16), 'per_position_2': (0.46, 0.1), 'per_size_2': (0.68, 0.7), 'obj_position_2': (-0.43, -0.11), 'obj_size_2': (0.62, 0.39), 'set_3': 'C:\\test\\src\\3-1-A', 'txt_position_3': (0.25, -0.33), 'txt_size_3': (0.99, 0.18), 'per_position_3': (-0.34, 0.11), 'per_size_3': (0.92, 0.67), 'obj_position_3': (0.47, -0.04), 'obj_size_3': (0.56, 0.38), 'set_4': 'C:\\test\\src\\3-1-B', 'txt_position_4': (-0.33, 0.3), 'txt_size_4': (0.84, 0.18), 'per_position_4': (0.45, 0.0), 'per_size_4': (0.69, 0.89), 'obj_position_4': (-0.42, -0.24), 'obj_size_4': (0.47, 0.32), 'set_5': 'C:\\test\\src\\3-1-B', 'txt_position_5': (-0.33, 0.3), 'txt_size_5': (0.84, 0.18), 'per_position_5': (0.45, 0.0), 'per_size_5': (0.69, 0.89), 'obj_position_5': (-0.42, -0.24), 'obj_size_5': (0.47, 0.32), 'set_6': 'C:\\test\\src\\3-1-A', 'txt_position_6': (0.25, -0.33), 'txt_size_6': (0.99, 0.18), 'per_position_6': (-0.34, 0.11), 'per_size_6': (0.92, 0.67), 'obj_position_6': (0.47, -0.04), 'obj_size_6': (0.56, 0.38), 'set_7': 'C:\\test\\src\\3-1-A', 'txt_position_7': (0.25, -0.33), 'txt_size_7': (0.99, 0.18), 'per_position_7': (-0.34, 0.11), 'per_size_7': (0.92, 0.67), 'obj_position_7': (0.47, -0.04), 'obj_size_7': (0.56, 0.38), 'set_8': 'C:\\test\\src\\3-1-B', 'txt_position_8': (-0.33, 0.3), 'txt_size_8': (0.84, 0.18), 'per_position_8': (0.45, 0.0), 'per_size_8': (0.69, 0.89), 'obj_position_8': (-0.42, -0.24), 'obj_size_8': (0.47, 0.32), 'set_9': 'C:\\test\\src\\3-1-A', 'txt_position_9': (0.25, -0.33), 'txt_size_9': (0.99, 0.18), 'per_position_9': (-0.34, 0.11), 'per_size_9': (0.92, 0.67), 'obj_position_9': (0.47, -0.04), 'obj_size_9': (0.56, 0.38), 'set_10': 'C:\\test\\src\\3-1-B', 'txt_position_10': (-0.33, 0.3), 'txt_size_10': (0.84, 0.18), 'per_position_10': (0.45, 0.0), 'per_size_10': (0.69, 0.89), 'obj_position_10': (-0.42, -0.24), 'obj_size_10': (0.47, 0.32), 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+29.5026 	WARNING 	Requested image 'C:\\test\\src\\3-1-C' not found but similar filename 'C:\\test\\src\\3-1-C.png' exists. This will be used instead but changing the filename is advised.
+29.5167 	EXP 	stimuli: autoDraw = False
+29.5167 	EXP 	fixation: autoDraw = False
+29.5167 	EXP 	txt: autoDraw = False
+29.5167 	EXP 	per: autoDraw = False
+29.5167 	EXP 	obj: autoDraw = False
+29.5167 	EXP 	stimuli: image = 'C:\\test\\src\\3-1-C'
+29.5167 	EXP 	fixation: autoDraw = True
+29.5173 	DATA 	Keypress: space
+29.6008 	EXP 	Device response: <KeyPress from None: t=29.495177700009663, value=space, duration=0.091088299988769>
+31.5185 	INFO 	Keyboard events cleared
+31.5184 	EXP 	stimuli: autoDraw = True
+31.5184 	EXP 	fixation: autoDraw = False
+31.5184 	EXP 	txt: autoDraw = True
+31.5184 	EXP 	per: autoDraw = True
+31.5184 	EXP 	obj: autoDraw = True
+31.7179 	EXP 	Device response: <KeyPress from None: t=31.71433500002604, value=space, duration=None>
+31.7181 	EXP 	New trial (rep=0, index=11): <Trial 11 (11 in rep 0) data={'set_1': 'C:\\test\\src\\4-2-C', 'txt_position_1': (0.42, -0.31), 'txt_size_1': (0.7, 0.16), 'per_position_1': (0.45, 0.12), 'per_size_1': (0.69, 0.66), 'obj_position_1': (-0.38, -0.16), 'obj_size_1': (0.79, 0.54), 'set_2': 'C:\\test\\src\\4-2-B', 'txt_position_2': (-0.31, 0.3), 'txt_size_2': (0.91, 0.27), 'per_position_2': (0.48, 0.0), 'per_size_2': (0.63, 0.9), 'obj_position_2': (-0.38, -0.14), 'obj_size_2': (0.77, 0.58), 'set_3': 'C:\\test\\src\\4-2-A', 'txt_position_3': (0.04, -0.3), 'txt_size_3': (1.22, 0.25), 'per_position_3': (-0.47, 0.14), 'per_size_3': (0.65, 0.62), 'obj_position_3': (0.35, 0.11), 'obj_size_3': (0.89, 0.55), 'set_4': 'C:\\test\\src\\4-2-B', 'txt_position_4': (-0.31, 0.3), 'txt_size_4': (0.91, 0.27), 'per_position_4': (0.48, 0.0), 'per_size_4': (0.63, 0.9), 'obj_position_4': (-0.38, -0.14), 'obj_size_4': (0.77, 0.58), 'set_5': 'C:\\test\\src\\4-2-A', 'txt_position_5': (0.04, -0.3), 'txt_size_5': (1.22, 0.25), 'per_position_5': (-0.47, 0.14), 'per_size_5': (0.65, 0.62), 'obj_position_5': (0.35, 0.11), 'obj_size_5': (0.89, 0.55), 'set_6': 'C:\\test\\src\\4-2-C', 'txt_position_6': (0.42, -0.31), 'txt_size_6': (0.7, 0.16), 'per_position_6': (0.45, 0.12), 'per_size_6': (0.69, 0.66), 'obj_position_6': (-0.38, -0.16), 'obj_size_6': (0.79, 0.54), 'set_7': 'C:\\test\\src\\4-2-C', 'txt_position_7': (0.42, -0.31), 'txt_size_7': (0.7, 0.16), 'per_position_7': (0.45, 0.12), 'per_size_7': (0.69, 0.66), 'obj_position_7': (-0.38, -0.16), 'obj_size_7': (0.79, 0.54), 'set_8': 'C:\\test\\src\\4-2-A', 'txt_position_8': (0.04, -0.3), 'txt_size_8': (1.22, 0.25), 'per_position_8': (-0.47, 0.14), 'per_size_8': (0.65, 0.62), 'obj_position_8': (0.35, 0.11), 'obj_size_8': (0.89, 0.55), 'set_9': 'C:\\test\\src\\4-2-B', 'txt_position_9': (-0.31, 0.3), 'txt_size_9': (0.91, 0.27), 'per_position_9': (0.48, 0.0), 'per_size_9': (0.63, 0.9), 'obj_position_9': (-0.38, -0.14), 'obj_size_9': (0.77, 0.58), 'set_10': 'C:\\test\\src\\4-2-C', 'txt_position_10': (0.42, -0.31), 'txt_size_10': (0.7, 0.16), 'per_position_10': (0.45, 0.12), 'per_size_10': (0.69, 0.66), 'obj_position_10': (-0.38, -0.16), 'obj_size_10': (0.79, 0.54), 'thisN': 11, 'thisTrialN': 11, 'thisRepN': 0}>
+31.7185 	WARNING 	Requested image 'C:\\test\\src\\4-2-C' not found but similar filename 'C:\\test\\src\\4-2-C.png' exists. This will be used instead but changing the filename is advised.
+31.7626 	EXP 	stimuli: autoDraw = False
+31.7626 	EXP 	fixation: autoDraw = False
+31.7626 	EXP 	txt: autoDraw = False
+31.7626 	EXP 	per: autoDraw = False
+31.7626 	EXP 	obj: autoDraw = False
+31.7626 	EXP 	stimuli: image = 'C:\\test\\src\\4-2-C'
+31.7626 	EXP 	fixation: autoDraw = True
+31.7630 	DATA 	Keypress: space
+31.8175 	EXP 	Device response: <KeyPress from None: t=31.71433500002604, value=space, duration=0.0910573999863118>
+33.7340 	INFO 	Keyboard events cleared
+33.7340 	EXP 	stimuli: autoDraw = True
+33.7340 	EXP 	txt: autoDraw = True
+33.7340 	EXP 	per: autoDraw = True
+33.7340 	EXP 	obj: autoDraw = True
+33.7681 	EXP 	fixation: autoDraw = False
+33.9522 	EXP 	Device response: <KeyPress from None: t=33.93452640000032, value=space, duration=None>
+33.9526 	EXP 	New trial (rep=0, index=12): <Trial 12 (12 in rep 0) data={'set_1': 'C:\\test\\src\\3-2-B', 'txt_position_1': (-0.27, 0.28), 'txt_size_1': (0.79, 0.23), 'per_position_1': (0.47, 0.0), 'per_size_1': (0.67, 0.9), 'obj_position_1': (-0.35, -0.16), 'obj_size_1': (0.55, 0.47), 'set_2': 'C:\\test\\src\\3-2-A', 'txt_position_2': (0.02, -0.28), 'txt_size_2': (1.1, 0.24), 'per_position_2': (-0.42, 0.15), 'per_size_2': (0.75, 0.6), 'obj_position_2': (0.26, 0.11), 'obj_size_2': (0.62, 0.52), 'set_3': 'C:\\test\\src\\3-2-B', 'txt_position_3': (-0.27, 0.28), 'txt_size_3': (0.79, 0.23), 'per_position_3': (0.47, 0.0), 'per_size_3': (0.67, 0.9), 'obj_position_3': (-0.35, -0.16), 'obj_size_3': (0.55, 0.47), 'set_4': 'C:\\test\\src\\3-2-A', 'txt_position_4': (0.02, -0.28), 'txt_size_4': (1.1, 0.24), 'per_position_4': (-0.42, 0.15), 'per_size_4': (0.75, 0.6), 'obj_position_4': (0.26, 0.11), 'obj_size_4': (0.62, 0.52), 'set_5': 'C:\\test\\src\\3-2-C', 'txt_position_5': (0.19, -0.27), 'txt_size_5': (0.76, 0.22), 'per_position_5': (0.42, 0.15), 'per_size_5': (0.76, 0.6), 'obj_position_5': (-0.41, -0.09), 'obj_size_5': (0.43, 0.6), 'set_6': 'C:\\test\\src\\3-2-C', 'txt_position_6': (0.19, -0.27), 'txt_size_6': (0.76, 0.22), 'per_position_6': (0.42, 0.15), 'per_size_6': (0.76, 0.6), 'obj_position_6': (-0.41, -0.09), 'obj_size_6': (0.43, 0.6), 'set_7': 'C:\\test\\src\\3-2-B', 'txt_position_7': (-0.27, 0.28), 'txt_size_7': (0.79, 0.23), 'per_position_7': (0.47, 0.0), 'per_size_7': (0.67, 0.9), 'obj_position_7': (-0.35, -0.16), 'obj_size_7': (0.55, 0.47), 'set_8': 'C:\\test\\src\\3-2-C', 'txt_position_8': (0.19, -0.27), 'txt_size_8': (0.76, 0.22), 'per_position_8': (0.42, 0.15), 'per_size_8': (0.76, 0.6), 'obj_position_8': (-0.41, -0.09), 'obj_size_8': (0.43, 0.6), 'set_9': 'C:\\test\\src\\3-2-C', 'txt_position_9': (0.19, -0.27), 'txt_size_9': (0.76, 0.22), 'per_position_9': (0.42, 0.15), 'per_size_9': (0.76, 0.6), 'obj_position_9': (-0.41, -0.09), 'obj_size_9': (0.43, 0.6), 'set_10': 'C:\\test\\src\\3-2-A', 'txt_position_10': (0.02, -0.28), 'txt_size_10': (1.1, 0.24), 'per_position_10': (-0.42, 0.15), 'per_size_10': (0.75, 0.6), 'obj_position_10': (0.26, 0.11), 'obj_size_10': (0.62, 0.52), 'thisN': 12, 'thisTrialN': 12, 'thisRepN': 0}>
+33.9531 	WARNING 	Requested image 'C:\\test\\src\\3-2-B' not found but similar filename 'C:\\test\\src\\3-2-B.png' exists. This will be used instead but changing the filename is advised.
+33.9937 	DATA 	Keypress: space
+33.9981 	EXP 	stimuli: autoDraw = False
+33.9981 	EXP 	fixation: autoDraw = False
+33.9981 	EXP 	txt: autoDraw = False
+33.9981 	EXP 	per: autoDraw = False
+33.9981 	EXP 	obj: autoDraw = False
+33.9981 	EXP 	stimuli: image = 'C:\\test\\src\\3-2-B'
+33.9981 	EXP 	fixation: autoDraw = True
+34.0507 	EXP 	Device response: <KeyPress from None: t=33.93452640000032, value=space, duration=0.0999244000413455>
+35.9693 	INFO 	Keyboard events cleared
+35.9692 	EXP 	stimuli: autoDraw = True
+35.9692 	EXP 	txt: autoDraw = True
+35.9692 	EXP 	per: autoDraw = True
+35.9692 	EXP 	obj: autoDraw = True
+36.0019 	EXP 	fixation: autoDraw = False
+36.2353 	EXP 	Device response: <KeyPress from None: t=36.226679700019304, value=space, duration=None>
+36.2357 	EXP 	New trial (rep=0, index=13): <Trial 13 (13 in rep 0) data={'set_1': 'C:\\test\\src\\5-3-B', 'txt_position_1': (-0.28, 0.19), 'txt_size_1': (0.95, 0.31), 'per_position_1': (0.51, 0.0), 'per_size_1': (0.58, 0.9), 'obj_position_1': (-0.3, -0.21), 'obj_size_1': (0.87, 0.43), 'set_2': 'C:\\test\\src\\5-3-C', 'txt_position_2': (0.18, -0.25), 'txt_size_2': (1.19, 0.29), 'per_position_2': (0.51, 0.18), 'per_size_2': (0.58, 0.54), 'obj_position_2': (-0.61, -0.07), 'obj_size_2': (0.37, 0.7), 'set_3': 'C:\\test\\src\\5-3-A', 'txt_position_3': (0.05, -0.25), 'txt_size_3': (1.39, 0.3), 'per_position_3': (-0.42, 0.19), 'per_size_3': (0.61, 0.53), 'obj_position_3': (0.38, 0.16), 'obj_size_3': (0.83, 0.48), 'set_4': 'C:\\test\\src\\5-3-C', 'txt_position_4': (0.18, -0.25), 'txt_size_4': (1.19, 0.29), 'per_position_4': (0.51, 0.18), 'per_size_4': (0.58, 0.54), 'obj_position_4': (-0.61, -0.07), 'obj_size_4': (0.37, 0.7), 'set_5': 'C:\\test\\src\\5-3-B', 'txt_position_5': (-0.28, 0.19), 'txt_size_5': (0.95, 0.31), 'per_position_5': (0.51, 0.0), 'per_size_5': (0.58, 0.9), 'obj_position_5': (-0.3, -0.21), 'obj_size_5': (0.87, 0.43), 'set_6': 'C:\\test\\src\\5-3-A', 'txt_position_6': (0.05, -0.25), 'txt_size_6': (1.39, 0.3), 'per_position_6': (-0.42, 0.19), 'per_size_6': (0.61, 0.53), 'obj_position_6': (0.38, 0.16), 'obj_size_6': (0.83, 0.48), 'set_7': 'C:\\test\\src\\5-3-B', 'txt_position_7': (-0.28, 0.19), 'txt_size_7': (0.95, 0.31), 'per_position_7': (0.51, 0.0), 'per_size_7': (0.58, 0.9), 'obj_position_7': (-0.3, -0.21), 'obj_size_7': (0.87, 0.43), 'set_8': 'C:\\test\\src\\5-3-B', 'txt_position_8': (-0.28, 0.19), 'txt_size_8': (0.95, 0.31), 'per_position_8': (0.51, 0.0), 'per_size_8': (0.58, 0.9), 'obj_position_8': (-0.3, -0.21), 'obj_size_8': (0.87, 0.43), 'set_9': 'C:\\test\\src\\5-3-A', 'txt_position_9': (0.05, -0.25), 'txt_size_9': (1.39, 0.3), 'per_position_9': (-0.42, 0.19), 'per_size_9': (0.61, 0.53), 'obj_position_9': (0.38, 0.16), 'obj_size_9': (0.83, 0.48), 'set_10': 'C:\\test\\src\\5-3-C', 'txt_position_10': (0.18, -0.25), 'txt_size_10': (1.19, 0.29), 'per_position_10': (0.51, 0.18), 'per_size_10': (0.58, 0.54), 'obj_position_10': (-0.61, -0.07), 'obj_size_10': (0.37, 0.7), 'thisN': 13, 'thisTrialN': 13, 'thisRepN': 0}>
+36.2362 	WARNING 	Requested image 'C:\\test\\src\\5-3-B' not found but similar filename 'C:\\test\\src\\5-3-B.png' exists. This will be used instead but changing the filename is advised.
+36.2503 	EXP 	stimuli: autoDraw = False
+36.2503 	EXP 	fixation: autoDraw = False
+36.2503 	EXP 	txt: autoDraw = False
+36.2503 	EXP 	per: autoDraw = False
+36.2503 	EXP 	obj: autoDraw = False
+36.2503 	EXP 	stimuli: image = 'C:\\test\\src\\5-3-B'
+36.2503 	EXP 	fixation: autoDraw = True
+36.2508 	DATA 	Keypress: space
+36.3340 	EXP 	Device response: <KeyPress from None: t=36.226679700019304, value=space, duration=0.09201680001569912>
+38.2515 	INFO 	Keyboard events cleared
+38.2514 	EXP 	stimuli: autoDraw = True
+38.2514 	EXP 	fixation: autoDraw = False
+38.2514 	EXP 	txt: autoDraw = True
+38.2514 	EXP 	per: autoDraw = True
+38.2514 	EXP 	obj: autoDraw = True
+38.4851 	EXP 	Device response: <KeyPress from None: t=38.47528810001677, value=space, duration=None>
+38.4855 	EXP 	New trial (rep=0, index=14): <Trial 14 (14 in rep 0) data={'set_1': 'C:\\test\\src\\2-1-B', 'txt_position_1': (-0.38, 0.15), 'txt_size_1': (0.71, 0.48), 'per_position_1': (0.4, 0.0), 'per_size_1': (0.8, 0.9), 'obj_position_1': (-0.41, -0.28), 'obj_size_1': (0.77, 0.35), 'set_2': 'C:\\test\\src\\2-1-C', 'txt_position_2': (0.2, -0.29), 'txt_size_2': (1.18, 0.27), 'per_position_2': (0.37, 0.15), 'per_size_2': (0.85, 0.61), 'obj_position_2': (-0.44, 0.14), 'obj_size_2': (0.72, 0.58), 'set_3': 'C:\\test\\src\\2-1-A', 'txt_position_3': (0.02, -0.28), 'txt_size_3': (1.45, 0.33), 'per_position_3': (-0.38, 0.17), 'per_size_3': (0.84, 0.56), 'obj_position_3': (0.43, 0.17), 'obj_size_3': (0.74, 0.56), 'set_4': 'C:\\test\\src\\2-1-C', 'txt_position_4': (0.2, -0.29), 'txt_size_4': (1.18, 0.27), 'per_position_4': (0.37, 0.15), 'per_size_4': (0.85, 0.61), 'obj_position_4': (-0.44, 0.14), 'obj_size_4': (0.72, 0.58), 'set_5': 'C:\\test\\src\\2-1-A', 'txt_position_5': (0.02, -0.28), 'txt_size_5': (1.45, 0.33), 'per_position_5': (-0.38, 0.17), 'per_size_5': (0.84, 0.56), 'obj_position_5': (0.43, 0.17), 'obj_size_5': (0.74, 0.56), 'set_6': 'C:\\test\\src\\2-1-B', 'txt_position_6': (-0.38, 0.15), 'txt_size_6': (0.71, 0.48), 'per_position_6': (0.4, 0.0), 'per_size_6': (0.8, 0.9), 'obj_position_6': (-0.41, -0.28), 'obj_size_6': (0.77, 0.35), 'set_7': 'C:\\test\\src\\2-1-A', 'txt_position_7': (0.02, -0.28), 'txt_size_7': (1.45, 0.33), 'per_position_7': (-0.38, 0.17), 'per_size_7': (0.84, 0.56), 'obj_position_7': (0.43, 0.17), 'obj_size_7': (0.74, 0.56), 'set_8': 'C:\\test\\src\\2-1-C', 'txt_position_8': (0.2, -0.29), 'txt_size_8': (1.18, 0.27), 'per_position_8': (0.37, 0.15), 'per_size_8': (0.85, 0.61), 'obj_position_8': (-0.44, 0.14), 'obj_size_8': (0.72, 0.58), 'set_9': 'C:\\test\\src\\2-1-A', 'txt_position_9': (0.02, -0.28), 'txt_size_9': (1.45, 0.33), 'per_position_9': (-0.38, 0.17), 'per_size_9': (0.84, 0.56), 'obj_position_9': (0.43, 0.17), 'obj_size_9': (0.74, 0.56), 'set_10': 'C:\\test\\src\\2-1-B', 'txt_position_10': (-0.38, 0.15), 'txt_size_10': (0.71, 0.48), 'per_position_10': (0.4, 0.0), 'per_size_10': (0.8, 0.9), 'obj_position_10': (-0.41, -0.28), 'obj_size_10': (0.77, 0.35), 'thisN': 14, 'thisTrialN': 14, 'thisRepN': 0}>
+38.4860 	WARNING 	Requested image 'C:\\test\\src\\2-1-B' not found but similar filename 'C:\\test\\src\\2-1-B.png' exists. This will be used instead but changing the filename is advised.
+38.5000 	EXP 	stimuli: autoDraw = False
+38.5000 	EXP 	fixation: autoDraw = False
+38.5000 	EXP 	txt: autoDraw = False
+38.5000 	EXP 	per: autoDraw = False
+38.5000 	EXP 	obj: autoDraw = False
+38.5000 	EXP 	stimuli: image = 'C:\\test\\src\\2-1-B'
+38.5000 	EXP 	fixation: autoDraw = True
+38.5004 	DATA 	Keypress: space
+38.6000 	EXP 	Device response: <KeyPress from None: t=38.47528810001677, value=space, duration=0.1245463999803178>
+40.5016 	INFO 	Keyboard events cleared
+40.5015 	EXP 	stimuli: autoDraw = True
+40.5015 	EXP 	fixation: autoDraw = False
+40.5015 	EXP 	txt: autoDraw = True
+40.5015 	EXP 	per: autoDraw = True
+40.5015 	EXP 	obj: autoDraw = True
+40.7186 	EXP 	Device response: <KeyPress from None: t=40.703394300013315, value=space, duration=None>
+40.7216 	EXP 	Imported src/outro.xlsx as conditions, 2 conditions, 1 params
+40.7218 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'outro_txt': '이상으로 모든 실험이 종료되었습니다.\n실험에 참여해주셔서 감사합니다.', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+40.7334 	INFO 	Keyboard events cleared
+40.7333 	EXP 	stimuli: autoDraw = False
+40.7333 	EXP 	fixation: autoDraw = False
+40.7333 	EXP 	txt: autoDraw = False
+40.7333 	EXP 	per: autoDraw = False
+40.7333 	EXP 	obj: autoDraw = False
+40.7333 	EXP 	text_2: height = np.float64(0.05)
+40.7333 	EXP 	text_2: height = np.float64(0.05)
+40.7333 	EXP 	text_2: height = np.float64(0.05)
+40.7333 	EXP 	text_2: text = '이상으로 모든 실험이 종료되었습니다.\n실험에 참여해주셔서 감사합니다.'
+40.7333 	EXP 	text_2: autoDraw = True
+40.7340 	DATA 	Keypress: space
+40.8169 	EXP 	Device response: <KeyPress from None: t=40.703394300013315, value=space, duration=0.09868180000921711>
+43.5836 	EXP 	Device response: <KeyPress from None: t=43.58274440001696, value=space, duration=None>
+43.5837 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'outro_txt': '실험에 참여하시면서 궁금했던 점이나 불편했던 점이 있으시면 편하게 말씀해주세요.\n\n소중한 시간 내어 참여해 주셔서 다시 한번 감사드립니다!', 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+43.6049 	INFO 	Keyboard events cleared
+43.6049 	EXP 	text_2: autoDraw = False
+43.6049 	EXP 	text_2: height = np.float64(0.05)
+43.6049 	EXP 	text_2: height = np.float64(0.05)
+43.6049 	EXP 	text_2: height = np.float64(0.05)
+43.6049 	EXP 	text_2: text = '실험에 참여하시면서 궁금했던 점이나 불편했던 점이 있으시면 편하게 말씀해주세요.\n\n소중한 시간 내어 참여해 주셔서 다시 한번 감사드립니다!'
+43.6049 	EXP 	text_2: autoDraw = True
+43.6056 	DATA 	Keypress: space
+43.7003 	EXP 	Device response: <KeyPress from None: t=43.58274440001696, value=space, duration=0.10769979999167845>
+47.0506 	EXP 	Device response: <KeyPress from None: t=47.04336230002809, value=space, duration=None>
+47.0676 	EXP 	text_2: autoDraw = False
+47.0677 	EXP 	test: status = STOPPED
+47.0870 	INFO 	saved data to 'C:\\test\\data\\674358_test_2026-11-27_16h49.26.122.csv'
+47.0884 	INFO 	saved data to C:\test\data\674358_test_2026-11-27_16h49.26.122.psydat
+47.0887 	DATA 	Keypress: space
+49.1772 	INFO 	Stopping keyboard key buffers.

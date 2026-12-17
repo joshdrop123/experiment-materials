@@ -1,0 +1,41 @@
+﻿intro_txt,thisN,thisTrialN,thisRepN,key_resp.keys,key_resp.rt,key_resp.duration,set_1,txt_position_1,txt_size_1,per_position_1,per_size_1,obj_position_1,obj_size_1,set_2,txt_position_2,txt_size_2,per_position_2,per_size_2,obj_position_2,obj_size_2,set_3,txt_position_3,txt_size_3,per_position_3,per_size_3,obj_position_3,obj_size_3,set_4,txt_position_4,txt_size_4,per_position_4,per_size_4,obj_position_4,obj_size_4,set_5,txt_position_5,txt_size_5,per_position_5,per_size_5,obj_position_5,obj_size_5,set_6,txt_position_6,txt_size_6,per_position_6,per_size_6,obj_position_6,obj_size_6,set_7,txt_position_7,txt_size_7,per_position_7,per_size_7,obj_position_7,obj_size_7,set_8,txt_position_8,txt_size_8,per_position_8,per_size_8,obj_position_8,obj_size_8,set_9,txt_position_9,txt_size_9,per_position_9,per_size_9,obj_position_9,obj_size_9,set_10,txt_position_10,txt_size_10,per_position_10,per_size_10,obj_position_10,obj_size_10,intro_loop.thisRepN,intro_loop.thisTrialN,intro_loop.thisN,intro_loop.thisIndex,img_loop.thisRepN,img_loop.thisTrialN,img_loop.thisN,img_loop.thisIndex,thisRow.t,notes,piloting,intro.started,introduction.started,key_resp.started,intro.stopped,intro_loop.key_resp.keys,intro_loop.key_resp.rt,intro_loop.key_resp.duration,participant,session,set,date,expName,expVersion,psychopyVersion,frameRate,expStart,
+"
+
+
+
+Introducion
+
+
+페이지를 넘기려면 스페이스바를 눌러주세요
+",0,0,0,space,3.9983987000005072,None,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,0,0,0,,,,,0.09291070000017498,,False,0.08858839999993506,0.09291070000017498,0.09291070000017498,4.109284899999693,space,3.9983987000005072,None,466947,001,1,2026-11-29_17h04.03.038,AOI_test,,2026.2.5,60.057823672565156,2026-11-29 17h04.03.120349 +0900,
+"
+안녕하세요.
+
+실험에 참여해주셔서 감사합니다.
+",1,1,0,space,0.1631601999997656,None,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,1,1,1,,,,,4.1307639999995445,,,4.126798000000235,4.1307639999995445,4.1307639999995445,4.304120499999954,space,0.1631601999997656,None,466947,001,1,2026-11-29_17h04.03.038,AOI_test,,2026.2.5,60.057823672565156,2026-11-29 17h04.03.120349 +0900,
+"
+이번 실험에서는 AI로 생성된 유튜브 썸네일 총 15개가 제시되며, 
+
+썸네일은 5가지 카테고리로 구성되어 있습니다.
+
+각 썸네일은 5초 동안 화면에 나타납니다.
+",2,2,0,space,0.08708810000007361,None,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,2,2,2,,,,,4.364804599999843,,,4.360192199999801,4.364804599999843,4.364804599999843,4.4536096000001635,space,0.08708810000007361,None,466947,001,1,2026-11-29_17h04.03.038,AOI_test,,2026.2.5,60.057823672565156,2026-11-29 17h04.03.120349 +0900,
+"
+실험 중에는 평소 유튜브에서 영상을 탐색하듯이 자연스럽게 화면을 봐주시면 됩니다.
+
+썸네일을 보다가 해당 영상을 보고 싶다는 생각이 들면 스페이스바를 눌러주세요.
+
+보고 싶지 않다면 아무것도 누르지 않으셔도 됩니다.
+",3,3,0,space,0.1292171999994025,None,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,3,3,3,,,,,4.519704199999978,,,4.512768999999935,4.519704199999978,4.519704199999978,4.653088199999729,space,0.1292171999994025,None,466947,001,1,2026-11-29_17h04.03.038,AOI_test,,2026.2.5,60.057823672565156,2026-11-29 17h04.03.120349 +0900,
+"
+또한 각 썸네일이 나타나기 전, 화면 중앙에 십자가(+) 표시가 제시됩니다.
+
+이때는 십자가를 응시해주시고, 썸네일이 나타나면 자유롭게 시선을 이동하며 봐주시면 됩니다.
+",4,4,0,space,0.4959029000001465,None,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,4,4,4,,,,,4.678027899999506,,,4.67301469999984,4.678027899999506,4.678027899999506,5.1857349000001705,space,0.4959029000001465,None,466947,001,1,2026-11-29_17h04.03.038,AOI_test,,2026.2.5,60.057823672565156,2026-11-29 17h04.03.120349 +0900,
+"정답이나 오답은 없으니, 평소 유튜브를 이용하는 것처럼 자연스럽게 참여해 주시면 됩니다.",5,5,0,space,0.40271190000021306,None,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,5,5,5,,,,,5.207408899999791,,,5.202238799999577,5.207408899999791,5.207408899999791,5.618711500000245,space,0.40271190000021306,None,466947,001,1,2026-11-29_17h04.03.038,AOI_test,,2026.2.5,60.057823672565156,2026-11-29 17h04.03.120349 +0900,
+"
+준비되셨으면 시작하겠습니다.
+
+스페이스바를 누르면 실험이 바로 시작됩니다.
+",6,6,0,space,0.4491801000003761,None,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,6,6,6,,,,,5.6371368999998595,,,5.631735099999787,5.6371368999998595,5.6371368999998595,6.101477899999736,space,0.4491801000003761,None,466947,001,1,2026-11-29_17h04.03.038,AOI_test,,2026.2.5,60.057823672565156,2026-11-29 17h04.03.120349 +0900,
+,0,0,0,,,,C:\test\src\2-3-C,None,None,None,None,None,None,C:\test\src\2-3-A,None,None,None,None,None,None,C:\test\src\2-3-B,None,None,None,None,None,None,C:\test\src\2-3-B,None,None,None,None,None,None,C:\test\src\2-3-C,None,None,None,None,None,None,C:\test\src\2-3-A,None,None,None,None,None,None,C:\test\src\2-3-B,None,None,None,None,None,None,C:\test\src\2-3-B,None,None,None,None,None,None,C:\test\src\2-3-C,None,None,None,None,None,None,C:\test\src\2-3-A,None,None,None,None,None,None,,,,,0,0,0,5,,,,,,,,,,,,,,,,,,,,

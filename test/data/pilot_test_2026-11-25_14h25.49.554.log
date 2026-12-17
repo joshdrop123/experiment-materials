@@ -1,0 +1,246 @@
+6.8100 	WARNING 	Trailing spaces were removed from the data file path 'C:\test\data/pilot_test_2026-11-25_14h25.49.554', it will be saved as 'C:\test\data\pilot_test_2026-11-25_14h25.49.554'.
+6.8133 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+6.8159 	INFO 	Loaded monitor calibration from ['2026_11_24 16:35']
+7.1067 	INFO 	Using renderer 'Intel(R) Arc(TM) 140V GPU (16GB)' for graphics
+7.1067 	INFO 	OpenGL version supported by driver is 4..
+7.1327 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001B6621AE110>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001B6621AE0B0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x000001B658293F70>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(1040.0), np.float64(600.0)], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+7.1328 	EXP 	window1: backgroundImage = ''
+7.1328 	EXP 	window1: backgroundFit = 'none'
+7.1516 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.1621 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.1712 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.1803 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.1897 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.1989 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.2089 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.2188 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.2279 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.2369 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.2461 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.2553 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.2647 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.2737 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.2840 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.2940 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.3034 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.3127 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.3222 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.3320 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.3414 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.3417 	DEBUG 	Uploading Texture Font fontname to graphics card
+7.3467 	DEBUG 	Upload of Texture Font fontname complete
+7.3606 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.3703 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.3803 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.3806 	DEBUG 	Uploading Texture Font fontname to graphics card
+7.3846 	DEBUG 	Upload of Texture Font fontname complete
+7.3857 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+7.3857 	EXP 	window1: recordFrameIntervals = False
+7.4771 	EXP 	window1: recordFrameIntervals = True
+8.8633 	EXP 	window1: recordFrameIntervals = False
+8.8633 	EXP 	Screen (0) actual frame rate measured at 60.19Hz
+8.8821 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8956 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9096 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9237 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9421 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9565 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9701 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9844 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9986 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0128 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0132 	DEBUG 	Uploading Texture Font fontname to graphics card
+9.0138 	DEBUG 	Upload of Texture Font fontname complete
+9.1974 	INFO 	keyboard.Keyboard is using ptb backend.
+9.1974 	EXP 	test: status = STARTED
+9.2578 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='모시기조시기', units='height', win=Window(...), wrapWidth=1)
+9.2699 	EXP 	Created stimuli = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='stimuli', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.5, 0.5]), texRes=128.0, units='height', win=Window(...))
+9.2707 	EXP 	Created fixation = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image=None, interpolate=True, mask=None, maskParams=None, name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.5, 0.5]), texRes=128.0, units='height', win=Window(...))
+9.2720 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text_2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='모시기조시기', units='height', win=Window(...), wrapWidth=1)
+0.0217 	EXP 	text: autoDraw = True
+5.0203 	DEBUG 	Read excel file with openpyxl: C:/test/src/img.xlsx
+5.0223 	EXP 	Imported C:/test/src/img.xlsx as conditions, 15 conditions, 20 params
+5.0228 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'set_1': 'C:\\test\\src\\5-3-B', 'AOI_1': None, 'set_2': 'C:\\test\\src\\5-3-C', 'AOI_2': None, 'set_3': 'C:\\test\\src\\5-3-A', 'AOI_3': None, 'set_4': 'C:\\test\\src\\5-3-C', 'AOI_4': None, 'set_5': 'C:\\test\\src\\5-3-B', 'AOI_5': None, 'set_6': 'C:\\test\\src\\5-3-A', 'AOI_6': None, 'set_7': 'C:\\test\\src\\5-3-B', 'AOI_7': None, 'set_8': 'C:\\test\\src\\5-3-B', 'AOI_8': None, 'set_9': 'C:\\test\\src\\5-3-A', 'AOI_9': None, 'set_10': 'C:\\test\\src\\5-3-C', 'AOI_10': None, 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+5.0233 	WARNING 	Requested image 'C:\\test\\src\\5-3-B' not found but similar filename 'C:\\test\\src\\5-3-B.png' exists. This will be used instead but changing the filename is advised.
+5.1227 	EXP 	text: autoDraw = False
+5.1227 	EXP 	stimuli: image = 'C:\\test\\src\\5-3-B'
+5.1227 	EXP 	fixation: autoDraw = True
+7.0247 	EXP 	stimuli: autoDraw = True
+7.1241 	EXP 	fixation: autoDraw = False
+10.0067 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'set_1': 'C:\\test\\src\\3-2-B', 'AOI_1': None, 'set_2': 'C:\\test\\src\\3-2-A', 'AOI_2': None, 'set_3': 'C:\\test\\src\\3-2-B', 'AOI_3': None, 'set_4': 'C:\\test\\src\\3-2-A', 'AOI_4': None, 'set_5': 'C:\\test\\src\\3-2-C', 'AOI_5': None, 'set_6': 'C:\\test\\src\\3-2-C', 'AOI_6': None, 'set_7': 'C:\\test\\src\\3-2-B', 'AOI_7': None, 'set_8': 'C:\\test\\src\\3-2-C', 'AOI_8': None, 'set_9': 'C:\\test\\src\\3-2-C', 'AOI_9': None, 'set_10': 'C:\\test\\src\\3-2-A', 'AOI_10': None, 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+10.0071 	WARNING 	Requested image 'C:\\test\\src\\3-2-B' not found but similar filename 'C:\\test\\src\\3-2-B.png' exists. This will be used instead but changing the filename is advised.
+10.0381 	EXP 	stimuli: autoDraw = False
+10.0381 	EXP 	fixation: autoDraw = False
+10.0381 	EXP 	stimuli: image = 'C:\\test\\src\\3-2-B'
+10.0381 	EXP 	fixation: autoDraw = True
+12.0083 	EXP 	stimuli: autoDraw = True
+12.0421 	EXP 	fixation: autoDraw = False
+15.0100 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'set_1': 'C:\\test\\src\\1-3-C', 'AOI_1': None, 'set_2': 'C:\\test\\src\\1-3-A', 'AOI_2': None, 'set_3': 'C:\\test\\src\\1-3-B', 'AOI_3': None, 'set_4': 'C:\\test\\src\\1-3-B', 'AOI_4': None, 'set_5': 'C:\\test\\src\\1-3-A', 'AOI_5': None, 'set_6': 'C:\\test\\src\\1-3-C', 'AOI_6': None, 'set_7': 'C:\\test\\src\\1-3-B', 'AOI_7': None, 'set_8': 'C:\\test\\src\\1-3-C', 'AOI_8': None, 'set_9': 'C:\\test\\src\\1-3-A', 'AOI_9': None, 'set_10': 'C:\\test\\src\\1-3-B', 'AOI_10': None, 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+15.0107 	WARNING 	Requested image 'C:\\test\\src\\1-3-C' not found but similar filename 'C:\\test\\src\\1-3-C.png' exists. This will be used instead but changing the filename is advised.
+15.0719 	EXP 	stimuli: autoDraw = False
+15.0719 	EXP 	fixation: autoDraw = False
+15.0719 	EXP 	stimuli: image = 'C:\\test\\src\\1-3-C'
+15.0719 	EXP 	fixation: autoDraw = True
+16.9971 	EXP 	stimuli: autoDraw = True
+17.0634 	EXP 	fixation: autoDraw = False
+18.9934 	DATA 	Mouse: Left button down, pos=(543,438)
+19.0794 	DATA 	Mouse:  Left button up, pos=(543,438)
+19.9825 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'set_1': 'C:\\test\\src\\2-1-B', 'AOI_1': None, 'set_2': 'C:\\test\\src\\2-1-C', 'AOI_2': None, 'set_3': 'C:\\test\\src\\2-1-A', 'AOI_3': None, 'set_4': 'C:\\test\\src\\2-1-C', 'AOI_4': None, 'set_5': 'C:\\test\\src\\2-1-A', 'AOI_5': None, 'set_6': 'C:\\test\\src\\2-1-B', 'AOI_6': None, 'set_7': 'C:\\test\\src\\2-1-A', 'AOI_7': None, 'set_8': 'C:\\test\\src\\2-1-C', 'AOI_8': None, 'set_9': 'C:\\test\\src\\2-1-A', 'AOI_9': None, 'set_10': 'C:\\test\\src\\2-1-B', 'AOI_10': None, 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+19.9831 	WARNING 	Requested image 'C:\\test\\src\\2-1-B' not found but similar filename 'C:\\test\\src\\2-1-B.png' exists. This will be used instead but changing the filename is advised.
+19.9972 	EXP 	stimuli: autoDraw = False
+19.9972 	EXP 	stimuli: autoDraw = False
+19.9972 	EXP 	fixation: autoDraw = False
+19.9972 	EXP 	stimuli: image = 'C:\\test\\src\\2-1-B'
+20.0057 	EXP 	fixation: autoDraw = True
+21.9970 	EXP 	stimuli: autoDraw = True
+21.9970 	EXP 	fixation: autoDraw = False
+24.9813 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'set_1': 'C:\\test\\src\\4-2-C', 'AOI_1': None, 'set_2': 'C:\\test\\src\\4-2-B', 'AOI_2': None, 'set_3': 'C:\\test\\src\\4-2-A', 'AOI_3': None, 'set_4': 'C:\\test\\src\\4-2-B', 'AOI_4': None, 'set_5': 'C:\\test\\src\\4-2-A', 'AOI_5': None, 'set_6': 'C:\\test\\src\\4-2-C', 'AOI_6': None, 'set_7': 'C:\\test\\src\\4-2-C', 'AOI_7': None, 'set_8': 'C:\\test\\src\\4-2-A', 'AOI_8': None, 'set_9': 'C:\\test\\src\\4-2-B', 'AOI_9': None, 'set_10': 'C:\\test\\src\\4-2-C', 'AOI_10': None, 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+24.9817 	WARNING 	Requested image 'C:\\test\\src\\4-2-C' not found but similar filename 'C:\\test\\src\\4-2-C.png' exists. This will be used instead but changing the filename is advised.
+25.0471 	EXP 	stimuli: autoDraw = False
+25.0471 	EXP 	stimuli: autoDraw = False
+25.0471 	EXP 	fixation: autoDraw = False
+25.0471 	EXP 	stimuli: image = 'C:\\test\\src\\4-2-C'
+25.0471 	EXP 	fixation: autoDraw = True
+26.9970 	EXP 	stimuli: autoDraw = True
+27.0493 	EXP 	fixation: autoDraw = False
+29.9857 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'set_1': 'C:\\test\\src\\1-2-B', 'AOI_1': None, 'set_2': 'C:\\test\\src\\1-2-C', 'AOI_2': None, 'set_3': 'C:\\test\\src\\1-2-A', 'AOI_3': None, 'set_4': 'C:\\test\\src\\1-2-C', 'AOI_4': None, 'set_5': 'C:\\test\\src\\1-2-B', 'AOI_5': None, 'set_6': 'C:\\test\\src\\1-2-A', 'AOI_6': None, 'set_7': 'C:\\test\\src\\1-2-A', 'AOI_7': None, 'set_8': 'C:\\test\\src\\1-2-B', 'AOI_8': None, 'set_9': 'C:\\test\\src\\1-2-C', 'AOI_9': None, 'set_10': 'C:\\test\\src\\1-2-C', 'AOI_10': None, 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+29.9866 	WARNING 	Requested image 'C:\\test\\src\\1-2-B' not found but similar filename 'C:\\test\\src\\1-2-B.png' exists. This will be used instead but changing the filename is advised.
+30.0551 	EXP 	stimuli: autoDraw = False
+30.0551 	EXP 	stimuli: autoDraw = False
+30.0551 	EXP 	fixation: autoDraw = False
+30.0551 	EXP 	stimuli: image = 'C:\\test\\src\\1-2-B'
+30.0551 	EXP 	fixation: autoDraw = True
+32.0080 	EXP 	stimuli: autoDraw = True
+32.0568 	EXP 	fixation: autoDraw = False
+34.9956 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'set_1': 'C:\\test\\src\\2-3-C', 'AOI_1': None, 'set_2': 'C:\\test\\src\\2-3-A', 'AOI_2': None, 'set_3': 'C:\\test\\src\\2-3-B', 'AOI_3': None, 'set_4': 'C:\\test\\src\\2-3-B', 'AOI_4': None, 'set_5': 'C:\\test\\src\\2-3-C', 'AOI_5': None, 'set_6': 'C:\\test\\src\\2-3-A', 'AOI_6': None, 'set_7': 'C:\\test\\src\\2-3-B', 'AOI_7': None, 'set_8': 'C:\\test\\src\\2-3-B', 'AOI_8': None, 'set_9': 'C:\\test\\src\\2-3-C', 'AOI_9': None, 'set_10': 'C:\\test\\src\\2-3-A', 'AOI_10': None, 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+34.9964 	WARNING 	Requested image 'C:\\test\\src\\2-3-C' not found but similar filename 'C:\\test\\src\\2-3-C.png' exists. This will be used instead but changing the filename is advised.
+35.0251 	EXP 	stimuli: autoDraw = False
+35.0251 	EXP 	stimuli: autoDraw = False
+35.0251 	EXP 	fixation: autoDraw = False
+35.0251 	EXP 	stimuli: image = 'C:\\test\\src\\2-3-C'
+35.0251 	EXP 	fixation: autoDraw = True
+37.0210 	EXP 	stimuli: autoDraw = True
+37.0377 	EXP 	fixation: autoDraw = False
+40.0108 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'set_1': 'C:\\test\\src\\3-1-C', 'AOI_1': None, 'set_2': 'C:\\test\\src\\3-1-C', 'AOI_2': None, 'set_3': 'C:\\test\\src\\3-1-A', 'AOI_3': None, 'set_4': 'C:\\test\\src\\3-1-B', 'AOI_4': None, 'set_5': 'C:\\test\\src\\3-1-B', 'AOI_5': None, 'set_6': 'C:\\test\\src\\3-1-A', 'AOI_6': None, 'set_7': 'C:\\test\\src\\3-1-A', 'AOI_7': None, 'set_8': 'C:\\test\\src\\3-1-B', 'AOI_8': None, 'set_9': 'C:\\test\\src\\3-1-A', 'AOI_9': None, 'set_10': 'C:\\test\\src\\3-1-B', 'AOI_10': None, 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+40.0117 	WARNING 	Requested image 'C:\\test\\src\\3-1-C' not found but similar filename 'C:\\test\\src\\3-1-C.png' exists. This will be used instead but changing the filename is advised.
+40.0411 	EXP 	stimuli: autoDraw = False
+40.0411 	EXP 	fixation: autoDraw = False
+40.0411 	EXP 	stimuli: image = 'C:\\test\\src\\3-1-C'
+40.0411 	EXP 	fixation: autoDraw = True
+42.0066 	EXP 	stimuli: autoDraw = True
+42.0744 	EXP 	fixation: autoDraw = False
+45.0080 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'set_1': 'C:\\test\\src\\1-1-A', 'AOI_1': None, 'set_2': 'C:\\test\\src\\1-1-B', 'AOI_2': None, 'set_3': 'C:\\test\\src\\1-1-C', 'AOI_3': None, 'set_4': 'C:\\test\\src\\1-1-A', 'AOI_4': None, 'set_5': 'C:\\test\\src\\1-1-C', 'AOI_5': None, 'set_6': 'C:\\test\\src\\1-1-B', 'AOI_6': None, 'set_7': 'C:\\test\\src\\1-1-C', 'AOI_7': None, 'set_8': 'C:\\test\\src\\1-1-A', 'AOI_8': None, 'set_9': 'C:\\test\\src\\1-1-B', 'AOI_9': None, 'set_10': 'C:\\test\\src\\1-1-A', 'AOI_10': None, 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+45.0088 	WARNING 	Requested image 'C:\\test\\src\\1-1-A' not found but similar filename 'C:\\test\\src\\1-1-A.png' exists. This will be used instead but changing the filename is advised.
+45.1056 	EXP 	stimuli: autoDraw = False
+45.1056 	EXP 	fixation: autoDraw = False
+45.1056 	EXP 	stimuli: image = 'C:\\test\\src\\1-1-A'
+45.1056 	EXP 	fixation: autoDraw = True
+46.2978 	EXP 	Device response: <KeyPress from None: t=46.1940864000062, value=right, duration=None>
+46.3658 	EXP 	Device response: <KeyPress from None: t=46.1940864000062, value=right, duration=0.16131299998960458>
+46.6285 	EXP 	Device response: <KeyPress from None: t=46.62568629998714, value=left, duration=None>
+46.7674 	EXP 	Device response: <KeyPress from None: t=46.62568629998714, value=left, duration=0.12948219999088906>
+46.8430 	EXP 	Device response: <KeyPress from None: t=46.827923000004375, value=left, duration=None>
+46.9462 	EXP 	Device response: <KeyPress from None: t=46.827923000004375, value=left, duration=0.1038142999750562>
+47.0222 	EXP 	stimuli: autoDraw = True
+47.1071 	EXP 	fixation: autoDraw = False
+47.2311 	EXP 	Device response: <KeyPress from None: t=47.22774639999261, value=right, duration=None>
+47.3929 	EXP 	Device response: <KeyPress from None: t=47.22774639999261, value=right, duration=0.15157320001162589>
+48.0223 	EXP 	Device response: <KeyPress from None: t=48.001001099997666, value=backspace, duration=None>
+48.1121 	EXP 	Device response: <KeyPress from None: t=48.001001099997666, value=backspace, duration=0.09599440000602044>
+48.1579 	EXP 	Device response: <KeyPress from None: t=48.149201399995945, value=backspace, duration=None>
+48.2613 	EXP 	Device response: <KeyPress from None: t=48.149201399995945, value=backspace, duration=0.09686170000350103>
+48.6133 	EXP 	Device response: <KeyPress from None: t=48.59959619998699, value=backspace, duration=None>
+48.7123 	EXP 	Device response: <KeyPress from None: t=48.59959619998699, value=backspace, duration=0.10268480001832359>
+50.0084 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'set_1': 'C:\\test\\src\\2-2-A', 'AOI_1': None, 'set_2': 'C:\\test\\src\\2-2-B', 'AOI_2': None, 'set_3': 'C:\\test\\src\\2-2-C', 'AOI_3': None, 'set_4': 'C:\\test\\src\\2-2-A', 'AOI_4': None, 'set_5': 'C:\\test\\src\\2-2-B', 'AOI_5': None, 'set_6': 'C:\\test\\src\\2-2-C', 'AOI_6': None, 'set_7': 'C:\\test\\src\\2-2-C', 'AOI_7': None, 'set_8': 'C:\\test\\src\\2-2-A', 'AOI_8': None, 'set_9': 'C:\\test\\src\\2-2-B', 'AOI_9': None, 'set_10': 'C:\\test\\src\\2-2-C', 'AOI_10': None, 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+50.0091 	WARNING 	Requested image 'C:\\test\\src\\2-2-A' not found but similar filename 'C:\\test\\src\\2-2-A.png' exists. This will be used instead but changing the filename is advised.
+50.0402 	EXP 	stimuli: autoDraw = False
+50.0402 	EXP 	fixation: autoDraw = False
+50.0402 	EXP 	stimuli: image = 'C:\\test\\src\\2-2-A'
+50.0402 	EXP 	fixation: autoDraw = True
+52.0070 	EXP 	stimuli: autoDraw = True
+52.0395 	EXP 	fixation: autoDraw = False
+52.3550 	EXP 	Device response: <KeyPress from None: t=52.32100399999763, value=0, duration=None>
+52.4419 	EXP 	Device response: <KeyPress from None: t=52.42311069997959, value=period, duration=None>
+52.4627 	EXP 	Device response: <KeyPress from None: t=52.32100399999763, value=0, duration=0.12943529998301528>
+52.5372 	EXP 	Device response: <KeyPress from None: t=52.52169649998541, value=9, duration=None>
+52.5746 	EXP 	Device response: <KeyPress from None: t=52.42311069997959, value=period, duration=0.1406262000091374>
+52.6779 	EXP 	Device response: <KeyPress from None: t=52.52169649998541, value=9, duration=0.1453279000124894>
+53.0066 	EXP 	Device response: <KeyPress from None: t=52.997409100004006, value=left, duration=None>
+53.1418 	EXP 	Device response: <KeyPress from None: t=52.997409100004006, value=left, duration=0.13398009998491034>
+53.2103 	EXP 	Device response: <KeyPress from None: t=53.197495800006436, value=left, duration=None>
+53.2804 	EXP 	Device response: <KeyPress from None: t=53.197495800006436, value=left, duration=0.07566739997128025>
+53.3505 	EXP 	Device response: <KeyPress from None: t=53.337765999982366, value=left, duration=None>
+53.4416 	EXP 	Device response: <KeyPress from None: t=53.337765999982366, value=left, duration=0.09595340001396835>
+53.5306 	EXP 	Device response: <KeyPress from None: t=53.500240499997744, value=left, duration=None>
+53.5962 	EXP 	Device response: <KeyPress from None: t=53.500240499997744, value=left, duration=0.09028249999391846>
+53.6639 	EXP 	Device response: <KeyPress from None: t=53.65394019999076, value=left, duration=None>
+53.7616 	EXP 	Device response: <KeyPress from None: t=53.65394019999076, value=left, duration=0.09738859999924898>
+53.8489 	EXP 	Device response: <KeyPress from None: t=53.8321975999861, value=left, duration=None>
+53.9078 	EXP 	Device response: <KeyPress from None: t=53.8321975999861, value=left, duration=0.065990300005069>
+54.7480 	EXP 	Device response: <KeyPress from None: t=54.70425559999421, value=right, duration=None>
+54.8807 	EXP 	Device response: <KeyPress from None: t=54.70425559999421, value=right, duration=0.1679852000088431>
+55.0080 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'set_1': 'C:\\test\\src\\3-3-A', 'AOI_1': None, 'set_2': 'C:\\test\\src\\3-3-B', 'AOI_2': None, 'set_3': 'C:\\test\\src\\3-3-C', 'AOI_3': None, 'set_4': 'C:\\test\\src\\3-3-C', 'AOI_4': None, 'set_5': 'C:\\test\\src\\3-3-A', 'AOI_5': None, 'set_6': 'C:\\test\\src\\3-3-B', 'AOI_6': None, 'set_7': 'C:\\test\\src\\3-3-C', 'AOI_7': None, 'set_8': 'C:\\test\\src\\3-3-A', 'AOI_8': None, 'set_9': 'C:\\test\\src\\3-3-B', 'AOI_9': None, 'set_10': 'C:\\test\\src\\3-3-C', 'AOI_10': None, 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+55.0088 	WARNING 	Requested image 'C:\\test\\src\\3-3-A' not found but similar filename 'C:\\test\\src\\3-3-A.png' exists. This will be used instead but changing the filename is advised.
+55.0378 	EXP 	stimuli: autoDraw = False
+55.0378 	EXP 	fixation: autoDraw = False
+55.0378 	EXP 	stimuli: image = 'C:\\test\\src\\3-3-A'
+55.0378 	EXP 	fixation: autoDraw = True
+55.3521 	EXP 	Device response: <KeyPress from None: t=55.34002750000218, value=backspace, duration=None>
+55.4281 	EXP 	Device response: <KeyPress from None: t=55.34002750000218, value=backspace, duration=0.08068519999505952>
+55.5107 	EXP 	Device response: <KeyPress from None: t=55.49483749998035, value=backspace, duration=None>
+55.5791 	EXP 	Device response: <KeyPress from None: t=55.49483749998035, value=backspace, duration=0.08397140001761727>
+55.6466 	EXP 	Device response: <KeyPress from None: t=55.628808999987086, value=backspace, duration=None>
+55.7472 	EXP 	Device response: <KeyPress from None: t=55.628808999987086, value=backspace, duration=0.09223320000455715>
+57.0043 	EXP 	stimuli: autoDraw = True
+57.0397 	EXP 	fixation: autoDraw = False
+57.6165 	EXP 	Device response: <KeyPress from None: t=57.60455990000628, value=1, duration=None>
+57.8100 	EXP 	Device response: <KeyPress from None: t=57.60455990000628, value=1, duration=0.19003969998448156>
+57.8406 	EXP 	Device response: <KeyPress from None: t=57.831754599988926, value=period, duration=None>
+58.0070 	EXP 	Device response: <KeyPress from None: t=57.831754599988926, value=period, duration=0.16710660001263022>
+58.3162 	EXP 	Device response: <KeyPress from None: t=58.29490069998428, value=6, duration=None>
+58.4070 	EXP 	Device response: <KeyPress from None: t=58.29490069998428, value=6, duration=0.10133480001240969>
+60.0040 	EXP 	New trial (rep=0, index=11): <Trial 11 (11 in rep 0) data={'set_1': 'C:\\test\\src\\4-1-A', 'AOI_1': None, 'set_2': 'C:\\test\\src\\4-1-A', 'AOI_2': None, 'set_3': 'C:\\test\\src\\4-1-B', 'AOI_3': None, 'set_4': 'C:\\test\\src\\4-1-C', 'AOI_4': None, 'set_5': 'C:\\test\\src\\4-1-C', 'AOI_5': None, 'set_6': 'C:\\test\\src\\4-1-B', 'AOI_6': None, 'set_7': 'C:\\test\\src\\4-1-B', 'AOI_7': None, 'set_8': 'C:\\test\\src\\4-1-C', 'AOI_8': None, 'set_9': 'C:\\test\\src\\4-1-A', 'AOI_9': None, 'set_10': 'C:\\test\\src\\4-1-A', 'AOI_10': None, 'thisN': 11, 'thisTrialN': 11, 'thisRepN': 0}>
+60.0052 	WARNING 	Requested image 'C:\\test\\src\\4-1-A' not found but similar filename 'C:\\test\\src\\4-1-A.png' exists. This will be used instead but changing the filename is advised.
+60.1832 	EXP 	stimuli: autoDraw = False
+60.1832 	EXP 	stimuli: autoDraw = False
+60.1832 	EXP 	fixation: autoDraw = False
+60.1832 	EXP 	stimuli: image = 'C:\\test\\src\\4-1-A'
+60.1832 	EXP 	fixation: autoDraw = True
+60.7226 	EXP 	Device response: <KeyPress from None: t=60.7118137999787, value=lalt, duration=None>
+62.0222 	EXP 	stimuli: autoDraw = True
+62.1896 	EXP 	fixation: autoDraw = False
+65.0163 	EXP 	New trial (rep=0, index=12): <Trial 12 (12 in rep 0) data={'set_1': 'C:\\test\\src\\5-1-C', 'AOI_1': None, 'set_2': 'C:\\test\\src\\5-1-B', 'AOI_2': None, 'set_3': 'C:\\test\\src\\5-1-B', 'AOI_3': None, 'set_4': 'C:\\test\\src\\5-1-A', 'AOI_4': None, 'set_5': 'C:\\test\\src\\5-1-A', 'AOI_5': None, 'set_6': 'C:\\test\\src\\5-1-C', 'AOI_6': None, 'set_7': 'C:\\test\\src\\5-1-C', 'AOI_7': None, 'set_8': 'C:\\test\\src\\5-1-A', 'AOI_8': None, 'set_9': 'C:\\test\\src\\5-1-B', 'AOI_9': None, 'set_10': 'C:\\test\\src\\5-1-A', 'AOI_10': None, 'thisN': 12, 'thisTrialN': 12, 'thisRepN': 0}>
+65.0171 	WARNING 	Requested image 'C:\\test\\src\\5-1-C' not found but similar filename 'C:\\test\\src\\5-1-C.png' exists. This will be used instead but changing the filename is advised.
+65.1139 	EXP 	stimuli: autoDraw = False
+65.1139 	EXP 	fixation: autoDraw = False
+65.1139 	EXP 	stimuli: image = 'C:\\test\\src\\5-1-C'
+65.1139 	EXP 	fixation: autoDraw = True
+67.0052 	EXP 	stimuli: autoDraw = True
+67.1211 	EXP 	fixation: autoDraw = False
+69.9925 	EXP 	New trial (rep=0, index=13): <Trial 13 (13 in rep 0) data={'set_1': 'C:\\test\\src\\5-2-A', 'AOI_1': None, 'set_2': 'C:\\test\\src\\5-2-A', 'AOI_2': None, 'set_3': 'C:\\test\\src\\5-2-C', 'AOI_3': None, 'set_4': 'C:\\test\\src\\5-2-B', 'AOI_4': None, 'set_5': 'C:\\test\\src\\5-2-C', 'AOI_5': None, 'set_6': 'C:\\test\\src\\5-2-B', 'AOI_6': None, 'set_7': 'C:\\test\\src\\5-2-A', 'AOI_7': None, 'set_8': 'C:\\test\\src\\5-2-C', 'AOI_8': None, 'set_9': 'C:\\test\\src\\5-2-C', 'AOI_9': None, 'set_10': 'C:\\test\\src\\5-2-B', 'AOI_10': None, 'thisN': 13, 'thisTrialN': 13, 'thisRepN': 0}>
+69.9943 	WARNING 	Requested image 'C:\\test\\src\\5-2-A' not found but similar filename 'C:\\test\\src\\5-2-A.png' exists. This will be used instead but changing the filename is advised.
+70.0969 	EXP 	stimuli: autoDraw = False
+70.0969 	EXP 	stimuli: autoDraw = False
+70.0969 	EXP 	fixation: autoDraw = False
+70.0969 	EXP 	stimuli: image = 'C:\\test\\src\\5-2-A'
+70.0969 	EXP 	fixation: autoDraw = True
+72.0058 	EXP 	stimuli: autoDraw = True
+72.1054 	EXP 	fixation: autoDraw = False
+74.9945 	EXP 	New trial (rep=0, index=14): <Trial 14 (14 in rep 0) data={'set_1': 'C:\\test\\src\\4-3-B', 'AOI_1': None, 'set_2': 'C:\\test\\src\\4-3-C', 'AOI_2': None, 'set_3': 'C:\\test\\src\\4-3-C', 'AOI_3': None, 'set_4': 'C:\\test\\src\\4-3-A', 'AOI_4': None, 'set_5': 'C:\\test\\src\\4-3-B', 'AOI_5': None, 'set_6': 'C:\\test\\src\\4-3-A', 'AOI_6': None, 'set_7': 'C:\\test\\src\\4-3-A', 'AOI_7': None, 'set_8': 'C:\\test\\src\\4-3-B', 'AOI_8': None, 'set_9': 'C:\\test\\src\\4-3-C', 'AOI_9': None, 'set_10': 'C:\\test\\src\\4-3-B', 'AOI_10': None, 'thisN': 14, 'thisTrialN': 14, 'thisRepN': 0}>
+74.9959 	WARNING 	Requested image 'C:\\test\\src\\4-3-B' not found but similar filename 'C:\\test\\src\\4-3-B.png' exists. This will be used instead but changing the filename is advised.
+75.1045 	EXP 	stimuli: autoDraw = False
+75.1045 	EXP 	stimuli: autoDraw = False
+75.1045 	EXP 	fixation: autoDraw = False
+75.1045 	EXP 	stimuli: image = 'C:\\test\\src\\4-3-B'
+75.1045 	EXP 	fixation: autoDraw = True
+77.0078 	EXP 	stimuli: autoDraw = True
+77.1055 	EXP 	fixation: autoDraw = False
+80.0225 	EXP 	stimuli: autoDraw = False
+80.0225 	EXP 	fixation: autoDraw = False
+80.0225 	EXP 	text_2: autoDraw = True
+81.0224 	EXP 	text_2: autoDraw = False
+81.0264 	EXP 	test: status = STOPPED
+81.0426 	INFO 	saved data to 'C:\\test\\data\\pilot_test_2026-11-25_14h25.49.554.csv'
+81.0457 	INFO 	saved data to C:\test\data\pilot_test_2026-11-25_14h25.49.554.psydat
+81.6713 	DEBUG 	Saving data for test ExperimentHandler
+81.6766 	INFO 	Stopping keyboard key buffers.

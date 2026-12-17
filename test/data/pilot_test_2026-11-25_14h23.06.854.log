@@ -1,0 +1,67 @@
+7.4724 	WARNING 	Trailing spaces were removed from the data file path 'C:\test\data/pilot_test_2026-11-25_14h23.06.854', it will be saved as 'C:\test\data\pilot_test_2026-11-25_14h23.06.854'.
+7.4754 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+7.4770 	INFO 	Loaded monitor calibration from ['2026_11_24 16:35']
+7.7722 	INFO 	Using renderer 'Intel(R) Arc(TM) 140V GPU (16GB)' for graphics
+7.7722 	INFO 	OpenGL version supported by driver is 4..
+7.8104 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000024E757FAF20>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000024E757FAF80>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000024E00791360>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(1040.0), np.float64(600.0)], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+7.8104 	EXP 	window1: backgroundImage = ''
+7.8105 	EXP 	window1: backgroundFit = 'none'
+7.8316 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.8438 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.8560 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.8683 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.8805 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.8923 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.9044 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.9166 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.9286 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.9407 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.9529 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.9655 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.9778 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.9899 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.0019 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.0146 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.0271 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.0397 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.0535 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.0667 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.0791 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.0795 	DEBUG 	Uploading Texture Font fontname to graphics card
+8.0858 	DEBUG 	Upload of Texture Font fontname complete
+8.1033 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.1167 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.1297 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.1301 	DEBUG 	Uploading Texture Font fontname to graphics card
+8.1346 	DEBUG 	Upload of Texture Font fontname complete
+8.1358 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+8.1358 	EXP 	window1: recordFrameIntervals = False
+8.2567 	EXP 	window1: recordFrameIntervals = True
+9.3309 	EXP 	window1: recordFrameIntervals = False
+9.3309 	EXP 	Screen (0) actual frame rate measured at 119.80Hz
+9.3430 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.3521 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.3614 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.3711 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.3809 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.3905 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.3999 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.4091 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.4185 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.4282 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.4285 	DEBUG 	Uploading Texture Font fontname to graphics card
+9.4289 	DEBUG 	Upload of Texture Font fontname complete
+9.5845 	INFO 	keyboard.Keyboard is using ptb backend.
+9.5846 	EXP 	test: status = STARTED
+9.6376 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='모시기조시기', units='height', win=Window(...), wrapWidth=1)
+9.6498 	EXP 	Created stimuli = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='stimuli', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.5, 0.5]), texRes=128.0, units='height', win=Window(...))
+9.6506 	EXP 	Created fixation = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image=None, interpolate=True, mask=None, maskParams=None, name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.5, 0.5]), texRes=128.0, units='height', win=Window(...))
+9.6520 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text_2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='모시기조시기', units='height', win=Window(...), wrapWidth=1)
+0.0118 	EXP 	text: autoDraw = True
+5.0061 	DEBUG 	Read excel file with openpyxl: C:/test/src/img.xlsx
+5.0081 	EXP 	Imported C:/test/src/img.xlsx as conditions, 15 conditions, 20 params
+5.0085 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'set_1': 'C:\\test\\src\\2-3-C', 'AOI_1': None, 'set_2': 'C:\\test\\src\\2-3-A', 'AOI_2': None, 'set_3': 'C:\\test\\src\\2-3-B', 'AOI_3': None, 'set_4': 'C:\\test\\src\\2-3-B', 'AOI_4': None, 'set_5': 'C:\\test\\src\\2-3-C', 'AOI_5': None, 'set_6': 'C:\\test\\src\\2-3-A', 'AOI_6': None, 'set_7': 'C:\\test\\src\\2-3-B', 'AOI_7': None, 'set_8': 'C:\\test\\src\\2-3-B', 'AOI_8': None, 'set_9': 'C:\\test\\src\\2-3-C', 'AOI_9': None, 'set_10': 'C:\\test\\src\\2-3-A', 'AOI_10': None, 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+5.0515 	DEBUG 	Saving data for test ExperimentHandler
+5.0536 	INFO 	saved data to C:\test\data\pilot_test_2026-11-25_14h23.06.854.psydat
+5.0597 	INFO 	saved data to 'C:\\test\\data\\pilot_test_2026-11-25_14h23.06.854.csv'
+5.0764 	INFO 	Stopping keyboard key buffers.
